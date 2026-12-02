@@ -3,15 +3,15 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_SEQ_00", "hash": "9B78DF13A4EA57A9", "target": "Faucertaux necesita ayuda para recuperar un pueblo en manos de unos forajidos." },
-    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_SEQ_01", "hash": "A635276CD1FD923B", "target": "Las Avispas Panzarroja se han instalado en un pueblo abandonado y lo han convertido en su guarida. Abate a un vigía Panzarroja, a un observador Panzarroja y a un ladrón Panzarroja." },
+    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_SEQ_01", "hash": "A635276CD1FD923B", "target": "Las Avispas Panzarroja se han instalado en un pueblo abandonado y lo han convertido en su guarida. Abate a un <ennoun(BNpcName,3,52,1,1)>, a un <ennoun(BNpcName,3,83,1,1)> y a un <ennoun(BNpcName,3,172,1,1)>." },
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_SEQ_02", "hash": "6E5C24B12A55DFC2", "target": "Has abatido a tres miembros de las Avispas Panzarroja. Informa a Faucertaux." },
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_SEQ_03", "hash": "29753C8A907851C4", "target": "Tras tu victoria, Faucertaux confía en que no tarde en llegar el día en que los hyur y los elezen vuelvan a vivir en paz en el pueblo." },
-    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_00", "hash": "25808BD74C2D5433", "target": "Abatir a un vigía Panzarroja" },
-    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_01", "hash": "99A5AD5B6A193D6C", "target": "Abatir a un observador Panzarroja" },
-    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_02", "hash": "52E3377145C0D538", "target": "Abatir a un ladrón Panzarroja" },
+    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_00", "hash": "25808BD74C2D5433", "target": "Abatir a un <ennoun(BNpcName,3,52,1,1)>" },
+    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_01", "hash": "99A5AD5B6A193D6C", "target": "Abatir a un <ennoun(BNpcName,3,83,1,1)>" },
+    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_02", "hash": "52E3377145C0D538", "target": "Abatir a un <ennoun(BNpcName,3,172,1,1)>" },
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_TODO_03", "hash": "546B74E0A15FC16B", "target": "Informar a Faucertaux" },
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_FAUCERTAUX_000_000", "hash": "1ECBA20DCD90E7D2", "target": "Quizá le hayan hablado de la Colmena de los Panzarroja. Ese lugar no siempre fue un nido de maleantes." },
-    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_FAUCERTAUX_000_001", "hash": "6F58FE357B7A591C", "target": "Allí estaba Boughbury, una aldea donde los hyur y los elezen vivían juntos en paz. Entonces llegó la Calamidad y todo se fue al cuerno. Cuando los vecinos huyeron, los hijos de puta de los Panzarroja se instalaron allí. Desde entonces campan a sus anchas." },
+    { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_FAUCERTAUX_000_001", "hash": "6F58FE357B7A591C", "target": "Allí estaba Boughbury, una aldea donde los hyur y los elezen vivían juntos en paz. Entonces llegó la Calamidad y todo se fue al cuerno. Cuando los vecinos huyeron, aquellas sabandijas se instalaron allí. Desde entonces campan a sus anchas." },
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_FAUCERTAUX_000_002", "hash": "01D1174CDF34EFFF", "target": "Queremos recuperar la aldea, pero los Panzarroja no son unos forajidos cualquiera. Nos ven venir a malms de distancia. ¿Qué me dice? ¿Se mete usted en el avispero y les arranca el aguijón a esos cabrones?" },
     { "gameKey": "quest/007/GaiUsa608_00770#TEXT_GAIUSA608_00770_FAUCERTAUX_000_010", "hash": "4129CD0153E8ABB1", "target": "Hoy ha luchado bien por nosotros, <if(gnum4,amiga,amigo)>. Cuando recuperemos Boughbury, podrá decir con orgullo que ayudó a que volviéramos a casa." }
   ]

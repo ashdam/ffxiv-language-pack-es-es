@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_SEQ_00", "hash": "AA8CA1C8D86604DC", "target": "Masatsuchi tiene un poco de hambre." },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_TODO_00", "hash": "98EA501F63A3F08C", "target": "Abatir tigres y obtener su carne" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_TODO_01", "hash": "DD0F8C30DED94EF0", "target": "Entregar la carne de tigre a Masatsuchi" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_000", "hash": "D1D2C59287E4CA42", "target": "¡Aj, jamás había tenido un hambre así!" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_001", "hash": "E2B4A7FE50B96337", "target": "Ah, hola. ¿Te importa si te pido una cosa?" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_002", "hash": "1C48E7CF95BFF31A", "target": "¡Te estaría enormemente agradecido si te dignaras a cazar un tigre o dos por mí!" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_003", "hash": "E2DFBE9B0CA66A88", "target": "No hay nada mejor que un buen filete de carne de tigre. ¿Qué me dices? ¡Por favor, estoy al borde de la inanición!" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_004", "hash": "13161628A1AF2FFC", "target": "En mi mente ya estoy masticando un suculentísimo trozo del más sabroso de los tigres..." },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_TODO_00", "hash": "98EA501F63A3F08C", "target": "Abatir a los <ennoun(BNpcName,3,5760,2,1)> y conseguir su carne" },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_TODO_01", "hash": "DD0F8C30DED94EF0", "target": "Entregar la <lowerhead(<sheet(EventItem,2002206,9)>)> a Masatsuchi" },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_000", "hash": "D1D2C59287E4CA42", "target": "¡Uf, vaya hambre! ¡Lo que daría por un buen trozo de carne!" },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_001", "hash": "E2B4A7FE50B96337", "target": "Anda, sigues por aquí. ¿Te puedo pedir un favor?" },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_002", "hash": "1C48E7CF95BFF31A", "target": "¿Me cazarías un tigre o dos en la cordillera Gensui? Te lo agradecería en el alma." },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_003", "hash": "E2DFBE9B0CA66A88", "target": "No hay nada como un buen filete de tigre. Venga, hazme ese favor, ¡que me muero de hambre!" },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_004", "hash": "13161628A1AF2FFC", "target": "Ya se me hace la boca agua solo de pensar en un buen trozo de esa carne..." },
     { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_010", "hash": "FAB178C15FD272AF", "target": "La carne... ¿la tienes?" },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_011", "hash": "8DA44888123E88AB", "target": "Vaya, es verdaderamente magnífica. Hacía demasiado que no comía tigre. No he podido cazar mucho desde que perdí la visión de un ojo en una batalla hace veinticinco años." },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_012", "hash": "D7E7F1142B12FC34", "target": "El jefe de la aldea de entonces me acogió y me dio de comer. A cambio, prometí trabajar los campos para él y los aldeanos. Es un trabajo agotador, pero sé que esta carne me dará fuerzas para seguir." },
-    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_013", "hash": "DCEBD93124E03D25", "target": "Gracias de nuevo por traérmela. ¡Voy a saborear cada bocado!" }
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_011", "hash": "8DA44888123E88AB", "target": "¡Qué buena pinta! Hacía muchísimo que no comía carne de tigre. Desde que perdí la vista de un ojo en una batalla, hace veinticinco años, apenas he podido salir a cazar." },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_012", "hash": "D7E7F1142B12FC34", "target": "El que era jefe de la aldea por entonces me acogió y me dio de comer. Desde entonces ayudo en el campo a cambio de la comida. Es un trabajo duro, pero este trozo de carne me va a dar fuerzas para rato." },
+    { "gameKey": "quest/027/StmBdz409_02732#TEXT_STMBDZ409_02732_MASATSUCHI_000_013", "hash": "DCEBD93124E03D25", "target": "Gracias, de verdad. ¡Voy a disfrutar hasta el último bocado!" }
   ]
 }

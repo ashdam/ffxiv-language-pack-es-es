@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_SEQ_00", "hash": "B8B3A26A58963DC1", "target": "<colortype(508)><edgecolortype(509)> Sincronización de misión<edgecolortype(0)><colortype(0)><br>Al carpintero laborioso de Ok'hanu no le vendrían mal un par de garras más. A falta de garras, unas manos también le sirven." },
-    { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_TODO_00", "hash": "7F77798D05A0D339", "target": "Recoger los haces de juncos recién cortados" },
+    { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_TODO_00", "hash": "7F77798D05A0D339", "target": "Recoger los <ennoun(EObjName,3,2014172,2,1)>" },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_TODO_01", "hash": "C41ADD0F84930F88", "target": "Dejar los <ennoun(EventItem,3,2003631,2,1)> en el lugar señalado" },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_TODO_02", "hash": "A7FDEBF97E791823", "target": "Hablar con el carpintero laborioso" },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_000", "hash": "16868998691EBFCC", "target": "¡Ohokaliy! ¿Tendrías un momento para echar una mano?" },
-    { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_001", "hash": "EF781F6AE2DD52E8", "target": "¡Los juncos han vuelto a crecer con más fuerza que nunca! Por fin podemos arreglar los tejados, que ya les hace falta." },
+    { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_001", "hash": "EF781F6AE2DD52E8", "target": "¡Los juncos han vuelto a crecer con más fuerza que nunca! Ya era hora de que pudiéramos arreglar los tejados." },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_002", "hash": "F9D3282505492F2B", "target": "Eso sí, los juncos recién cortados no sirven, ¡qué va! Hay que dejarlos secar bien o los tejados se vendrán abajo en cuanto caigan cuatro gotas." },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_003", "hash": "DDCC929451513936", "target": "¿Puedes recoger los haces de juncos recién cortados que hay junto al edificio del este y llevarlos a Kozanuakiy? Allí los secará la brisa. Échanos una mano y verás cómo te gusta la recompensa." },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_004", "hash": "8DFD74BA18EF7A2B", "target": "Si dejamos los juncos donde están, acabarán llenos de moho. En Kozanuakiy sopla una brisa que los secará y así podremos usarlos en los tejados." },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_005", "hash": "BF0BA9D69F5C5DCB", "target": "¿Ya los has llevado? ¡Muchas gracias! Ahora podremos arreglar los tejados y dormir sin miedo a que se nos caigan encima." },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_006", "hash": "D9286E1B922C9D8B", "target": "Supongo que te preguntarás por qué te hice cruzar el bosque <if(gnum4,cargada,cargado)> de juncos. Pues bien, Kozanuakiy significa «tierra del santuario seco» en nuestra lengua." },
-    { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_007", "hash": "7A43EF1225791668", "target": "Cuentan las leyendas que la brisa junto al santuario es tan agradable que Kixaihih posó allí en su día sus alas cansadas." },
+    { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_007", "hash": "7A43EF1225791668", "target": "Cuenta la leyenda que la brisa junto al santuario es tan agradable que Kixaihih se posó allí una vez para descansar las alas." },
     { "gameKey": "quest/050/KinGzc009_05068#TEXT_KINGZC009_05068_CRAFTSMANHANUHANU05068_000_008", "hash": "5DC23EFF1F4B5456", "target": "Una vez secos los juncos y remendados los tejados, nuestros hogares estarán mejor protegidos de las inclemencias. Y esa tranquilidad no tiene precio. ¡Así que aquí tienes tu merecida recompensa!" }
   ]
 }

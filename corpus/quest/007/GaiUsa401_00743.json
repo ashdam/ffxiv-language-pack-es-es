@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_SEQ_00", "hash": "7DDD49E75D70F56D", "target": "Buscarron quiere que les lleves algo a los silfos." },
-    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_SEQ_01", "hash": "83CFF9342609BCD4", "target": "Buscarron quiere hacerles un regalo a los silfos del Pequeño Solaz para estrechar lazos con ellos. Llévale su <ennoun(EventItem,3,2000595,1,1)> a Knolexia, en el Pequeño Solaz." },
+    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_SEQ_01", "hash": "83CFF9342609BCD4", "target": "Buscarron quiere enviar un regalo a los silfos del <sheet(PlaceName,113,0)> para estrechar lazos con ellos. Llévale a Knolexia, en el poblado, el <ennoun(EventItem,3,2000595,1,1)> que te ha dado." },
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_SEQ_02", "hash": "6171A23F83ED7867", "target": "El detalle de Buscarron conmueve a Knolexia. Con un poco de suerte, este gesto y otros como él ayudarán a que Gridania y los silfos se lleven cada vez mejor." },
-    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_TODO_00", "hash": "1E6E108F7592A6B9", "target": "Entregar el aceite de rosa de Azeyma a Knolexia en el Pequeño Solaz" },
-    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_BUSCARRON_000_000", "hash": "46530AF260631BFA", "target": "Oye, <if(gnum4,amiga,amigo)>, quería pedirte que les llevaras este aceite de rosa de Azeyma a los silfos del Pequeño Solaz." },
-    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_BUSCARRON_000_001", "hash": "6E7D3009107638C3", "target": "Es para celebrar que su anciano ha vuelto sano y salvo, y para que sepan que en Gridania queremos contar con ellos." },
+    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_TODO_00", "hash": "1E6E108F7592A6B9", "target": "Entregar el <lower(<sheet(EventItem,2000595,9)>)> a Knolexia en el <sheet(PlaceName,113,0)>" },
+    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_BUSCARRON_000_000", "hash": "46530AF260631BFA", "target": "Oye, <if(gnum4,amiga,amigo)>, ¿podrías llevarles este <lower(<sheet(EventItem,2000595,9)>)> a los silfos del Pequeño Solaz?" },
+    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_BUSCARRON_000_001", "hash": "6E7D3009107638C3", "target": "Es para celebrar que su anciano ha vuelto sano y salvo. Y para que sepan que en Gridania queremos estar de su lado." },
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_BUSCARRON_000_002", "hash": "9F18786C62A79C46", "target": "El bosque ya no es lo que era. Desde la Calamidad, los elementales están más débiles. Hasta que se recuperen, nos toca a nosotros proteger el bosque. Y solos no podremos. Necesitamos que los silfos arrimen el hombro." },
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_BUSCARRON_000_003", "hash": "7B5E14AB8AF97F16", "target": "Solo si luchamos codo con codo saldremos adelante y salvaremos el bosque de los Doce. Este regalo es una forma de decir que podemos dejar atrás estos tiempos oscuros, gridanianos y silfos juntos." },
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_KNOLEXIA_000_020", "hash": "F2F2E38F74B118DA", "target": "¿Un regalo del caminante Buscarron? ¿Un regalo para estos?" },
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_KNOLEXIA_000_021", "hash": "3F5AFC065D8058D4", "target": "¡Qué aroma tan delicioso! ¡Esta nunca había olido nada parecido!" },
     { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_KNOLEXIA_000_022", "hash": "92263693791C6BCC", "target": "El caminante Buscarron y <if(gnum4,la aventurera,el aventurero)> son muy amables. Esta se lo agradece de corazón." },
-    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_KNOLEXIA_000_023", "hash": "CB4930C868FAF961", "target": "Muchos caminantes dan miedo. Muchos mienten y engañan a estos. Pero este detalle ha conmovido a esta. ¡Que estos sean amigos para siempre!" }
+    { "gameKey": "quest/007/GaiUsa401_00743#TEXT_GAIUSA401_00743_KNOLEXIA_000_023", "hash": "CB4930C868FAF961", "target": "Muchos caminantes dan miedo. Muchos mienten y engañan a estos. Pero el caminante Buscarron y su amistad han conmovido a esta. ¡Que estos y los caminantes sean amigos para siempre!" }
   ]
 }

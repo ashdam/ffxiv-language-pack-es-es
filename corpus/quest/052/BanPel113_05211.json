@@ -3,14 +3,14 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_SEQ_00", "hash": "96D2DBF234ED6D8A", "target": "Yubli quiere preparar más incienso para espantar a las alimañas.<br><br>※Ten en cuenta que la dificultad de esta misión se ha ajustado a tu nivel actual. Además, no podrás avanzar en ella con una clase o job distinto del que tenías al aceptarla." },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_TODO_00", "hash": "D71249052CE21773", "target": "Usar los extractores de néctar en las flores fragantes cerca de Xodune" },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_TODO_00", "hash": "D71249052CE21773", "target": "Recoger néctar de las <sheet(EObjName,2014492,2)> cerca de Xodune con los <sheet(EventItem,2003721,2)>" },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_TODO_01", "hash": "91C7706CE765C6BD", "target": "Entregar el <lower(<sheet(EventItem,2003722,9)>)> a Yubli" },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_000", "hash": "89CCEC77C3625A32", "target": "Llevamos un tiempo usando un incienso muy fuerte para ahuyentar a las alimañas. Nos queda poco, así que pronto habrá que preparar más." },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_001", "hash": "34EF203AAE971CB8", "target": "El problema es que nos falta el néctar de una flor muy aromática. Crece en un sitio algo peligroso y hay poca gente a la que podamos pedirle que vaya." },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_002", "hash": "BD93F037801B6BAF", "target": "¡Pero seguro que <if(gnum4,nuestra asesora especial,nuestro asesor especial)> puede con ello! Toma estos extractores. Te servirán para sacar el néctar sin estropear las plantas. Encontrarás las flores por los alrededores de Xodune." },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_001", "hash": "34EF203AAE971CB8", "target": "El problema es que nos falta el néctar de una flor muy aromática. Crece en un sitio algo peligroso y hay poca gente a la que podamos pedirle que se acerque." },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_002", "hash": "BD93F037801B6BAF", "target": "¡Pero seguro que <if(gnum4,nuestra asesora especial,nuestro asesor especial)> puede con ello! Toma estos extractores. Sirven para recoger el néctar sin dañar las plantas. Encontrarás las flores por los alrededores de Xodune." },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_010", "hash": "D958379B1AACF532", "target": "¡Ya estás de vuelta! ¿Has podido recoger bastante néctar?" },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_020", "hash": "44EF82C3776FB0AD", "target": "¡Ese es el aroma! Buen trabajo, <split(<string(gstr1)>, ,1)>." },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_021", "hash": "4F977DA947E51C0A", "target": "La receta del incienso nos la enseñaron los Hanuhanu. Por lo visto, funciona especialmente bien con las alimañas de Kozama'uka." },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_020", "hash": "44EF82C3776FB0AD", "target": "¡Reconozco ese aroma! Buen trabajo, <split(<string(gstr1)>, ,1)>." },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_021", "hash": "4F977DA947E51C0A", "target": "La receta del incienso nos la enseñaron los Hanuhanu. Por lo visto, funciona especialmente bien para ahuyentar a las alimañas de Kozama'uka." },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_022", "hash": "2F447052B6FA8B7E", "target": "¡Desde que usamos ese incienso nos cruzamos con menos alimañas y los visitantes están más contentos! Y los guías pueden trabajar algo más tranquilos. Se nos gasta enseguida, eso sí. ¡Te avisaré cuando haga falta más!" }
   ]
 }

@@ -3,15 +3,15 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_SEQ_00", "hash": "A2D67B545CCDB7A1", "target": "Caur necesita la ayuda de <if(gnum4,una mujer,un hombre)> fuerte." },
-    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_00", "hash": "E945A3D7D8A402DF", "target": "Obtener un <ennoun(EventItem,3,2002294,1,1)> de la tienda en ruinas" },
+    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_00", "hash": "E945A3D7D8A402DF", "target": "Sacar un <ennoun(EventItem,3,2002294,1,1)> de la <ennoun(EObjName,3,2008718,1,1)>" },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_01", "hash": "9904411AB071DF3F", "target": "Entregar el <ennoun(EventItem,3,2002294,1,1)> a Caur" },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_000", "hash": "86A7627360ED45A6", "target": "¿Puedo pedirte que nos ayudes a reparar la tienda?" },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_001", "hash": "531ADA1DA9E181E3", "target": "El poste central que la sostiene lleva meses debilitándose y temo que no aguante mucho más." },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_002", "hash": "31ED89DC4182C12E", "target": "Pero el otro día vi que hay un poste perfecto justo al sur de aquí. Lo encontrarás entre los restos de una tienda Kahkol destruida por los Buduga." },
-    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_003", "hash": "47D81111ABE7D058", "target": "Hay otro poste justo al sur de aquí. Lo encontrarás entre los restos de una tienda Kahkol destruida por los Buduga." },
+    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_003", "hash": "47D81111ABE7D058", "target": "Justo al sur de aquí hay un poste que nos serviría. Está entre los restos de una tienda Kahkol que destruyeron los Buduga." },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_010", "hash": "A5C3864438711A23", "target": "¿Pudiste encontrar el poste?" },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_011", "hash": "58BD973C1354C384", "target": "¡Oh, gracias! Esto aguantará muchos años más." },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_012", "hash": "09CB8F8176431F1C", "target": "Nunca nos falta lana para las cubiertas de las tiendas, pero encontrar troncos sólidos que sirvan de poste no es tan sencillo." },
-    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_013", "hash": "7B5132DCB291C82E", "target": "Nos has hecho un gran favor de verdad. Gracias." }
+    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_013", "hash": "7B5132DCB291C82E", "target": "Gracias, nos has hecho un gran favor." }
   ]
 }

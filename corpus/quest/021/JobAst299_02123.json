@@ -2,7 +2,7 @@
   "conversation": "quest/021/JobAst299_02123",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_000", "hash": "2E316D61778D4A8A", "target": "Le doy la bienvenida al Ateneo Astrológico. ¿Le ha traído el destino hasta aquí? ¿O acaso ha venido a aprender más sobre el destino?" },
+    { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_000", "hash": "2E316D61778D4A8A", "target": "Le doy la bienvenida al Ateneo Astrológico. ¿Le ha traído el destino hasta aquí? ¿O ha venido para aprender a descifrarlo?" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_Q1_000_000", "hash": "0FE2C2D5DDDE38B9", "target": "¿Deseas saber más sobre el destino?" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_A1_000_001", "hash": "7F1206FC323C0958", "target": "Sí" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_A1_000_002", "hash": "E9853E2B0B83A44B", "target": "No" },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_A2_000_001", "hash": "ACA3B1D60159036B", "target": "Sí" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_A2_000_002", "hash": "38E1CA6CD38A0628", "target": "No" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_010", "hash": "320C07491D233B1A", "target": "<split(<string(gstr1)>, ,1)>. Vaya... No me lo esperaba. Aunque ¿qué es un nombre sino la manera que tienen los padres de influir en el rumbo de la vida de sus hijos? ¡Un rumbo que ya está escrito! En cierto modo, claro." },
-    { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_0011", "hash": "39C3A5FBFDA57355", "target": "Me llamo Jannequinard de Durendaire y soy astrólogo de la Santa Sede. Recuerde ese nombre, porque resonará por siempre en los anales de Ishgard. Bueno... en cuanto yo me haga un hueco en ellos. ¡En cuanto <italic(1)>nosotros<italic(0)> nos lo hagamos!" },
+    { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_0011", "hash": "39C3A5FBFDA57355", "target": "Me llamo Jannequinard de Durendaire y soy astrólogo de la Santa Sede. Recuerde ese nombre, porque resonará para siempre en los anales de Ishgard. Bueno... en cuanto yo me haga un hueco en ellos. ¡En cuanto <italic(1)>nosotros<italic(0)> nos lo hagamos!" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_015", "hash": "7F61F431CD2E680B", "target": "Bueno... eh... Qué incómodo. Mentiría si dijera que es la primera vez que me rechazan hoy... ¡Pero, por los Doce, habría jurado que usted era <if(gnum4,la mujer,el hombre)> de mi visión!" }
   ]
 }

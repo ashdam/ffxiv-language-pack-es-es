@@ -3,12 +3,12 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_SEQ_00", "hash": "F0DFEE5B17088901", "target": "Vuyargur busca a alguien que pueda hacer una entrega con rapidez.<br><br>※Ten en cuenta que la dificultad de esta misión se ha ajustado a tu nivel actual. Además, no podrás avanzar en ella con una clase o job distinto del que tenías al aceptarla." },
-    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_TODO_00", "hash": "8B5F7AB84240DB4D", "target": "Habla con el recolector de hielo Yok Huy en Zirgorteh el Acogedor." },
-    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_TODO_01", "hash": "E2E4FD1F5B1B4FC1", "target": "Entrega el <ennoun(EventItem,3,2003782,1,1)> al vendedor ambulante de productos perecederos." },
-    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_TODO_02", "hash": "A10A020831B2B61D", "target": "Habla con Vuyargur." },
+    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_TODO_00", "hash": "8B5F7AB84240DB4D", "target": "Hablar con el recolector de hielo Yok Huy en Zirgorteh el Acogedor" },
+    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_TODO_01", "hash": "E2E4FD1F5B1B4FC1", "target": "Entregar el <lower(<sheet(EventItem,2003782,9)>)> al vendedor ambulante de productos perecederos" },
+    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_TODO_02", "hash": "A10A020831B2B61D", "target": "Hablar con Vuyargur" },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_000", "hash": "1DB5440F3C89214C", "target": "Ah, <split(<string(gstr1)>, ,1)>, justo la persona que buscaba. ¿Podría hacer una entrega?" },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_001", "hash": "3618FA298AE53C5A", "target": "Verá, la restauración cuesta dinero. Un amigo que se dedica al comercio nos sugirió que vendiéramos el hielo natural que se forma aquí arriba. Está convencido de que encontraría compradores." },
-    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_002", "hash": "00C1D26C846EB304", "target": "Le bajamos el hielo hasta la ladera y él lo vende en la ciudad. Hay que darse prisa para que la carga no se derrita, y a nuestro paso no llegamos a tiempo." },
+    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_002", "hash": "00C1D26C846EB304", "target": "Bajamos el hielo de la montaña y se lo entregamos al vendedor, que lo lleva a la ciudad. Hay que darse prisa para que la carga no se derrita, y a nuestro paso no llegamos a tiempo." },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_003", "hash": "B9640E10508D98E3", "target": "¿Le importaría llevarlo en nuestro lugar? Al fondo de la Despensa Alta encontrará al recolector de hielo. Le dará el carámbano más grande que pueda cargar." },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_STORAGEYOKHUY05354_000_010", "hash": "6D5E96F23DAB62D3", "target": "¿Otro carámbano para vender? A ver si tengo uno que puedas cargar..." },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_STORAGEYOKHUY05354_000_011", "hash": "BDC9ACB3E7056C65", "target": "Aquí tienes un carámbano de agua de manantial. Lo acabo de recoger." },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_ICEBLOCKPELUPELU05354_000_022", "hash": "6F476AA490F9E298", "target": "Me pasaría el día hablándote de todo lo que se puede hacer en la cocina con este hielo. ¡Y de lo bien que se vende! Pero tengo que llevarlo a Tuliyollal antes de que se derrita." },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_ICEBLOCKPELUPELU05354_000_023", "hash": "F4B8F7D86826C568", "target": "¡Gracias por traerlo tan deprisa! Dile a Vuyargur que le daré su parte de las ganancias cuando vuelva." },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_030", "hash": "29D6C0A7EFCB0DE8", "target": "Gracias por llevarle el carámbano. Seguro que los clientes de Tuliyollal también agradecen el envío." },
-    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_031", "hash": "35B29B1D1A6A851F", "target": "Se puede hacer hielo por arte de magia, claro. Pero me dicen que el sabor delicado de nuestra agua de manantial hace que sea muy apreciada para los platos helados." },
+    { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_031", "hash": "35B29B1D1A6A851F", "target": "Se puede hacer hielo con magia, claro. Pero me dicen que para preparar platos helados se aprecia mucho el sabor suave del agua de nuestro manantial." },
     { "gameKey": "quest/053/BanYok119_05354#TEXT_BANYOK119_05354_VUYARGUR_000_032", "hash": "4A458A77FFA08067", "target": "Hemos tenido suerte con este trato. Espero que el hielo siga vendiéndose bien hasta que acabemos la restauración." }
   ]
 }

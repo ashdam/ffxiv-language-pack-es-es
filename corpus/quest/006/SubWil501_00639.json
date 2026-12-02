@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_SEQ_00", "hash": "19FB0598FDF71565", "target": "F'hobhas desea enseñarte a engarzar materia." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_SEQ_01", "hash": "1B71811969521EF4", "target": "En la Hoguera, F'hobhas se ofrece a enseñarte a engarzar materia en el equipo. Habla de nuevo con ella para comenzar tu aprendizaje." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_SEQ_02", "hash": "FBF42ED62EE7FFD3", "target": "Ya estás <if(gnum4,instruida,instruido)> en las artes del engarce de materia. Aprovecha este conocimiento y prueba a engarzar materia en el equipo." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_SEQ_01", "hash": "1B71811969521EF4", "target": "En la Hoguera, F'hobhas se ofrece a enseñarte a engarzar materia en el equipo. Vuelve a hablar con ella para que te explique cómo se hace." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_SEQ_02", "hash": "FBF42ED62EE7FFD3", "target": "Ya sabes engarzar materia. Prueba lo que has aprendido con una pieza de equipo." },
     { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_TODO_00", "hash": "395BC875535DE254", "target": "Hablar con F'hobhas" },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_000", "hash": "8A191B8EDCF95DC2", "target": "Vaya, hola. Veo que eres artesan<if(gnum4,a,o)>, como yo." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_001", "hash": "93B4E078ECA77DF5", "target": "¿Quizá te interese aprender a engarzar materia en el equipo? Si es así, será un placer enseñarrrte." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_010", "hash": "7B33BE86841FE523", "target": "¿<if(gnum4,Lista,Listo)> para empezar? ¡Bien! Pues bien, hay una cosa imporrrtante que tener en cuenta al engarzar: las ranuras de materia." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_011", "hash": "FB5B005856BC47CF", "target": "Lo primero es la materia carbonizada, un catalizador necesario en el proceso de engarce. Esta sustancia se encuentra porrr toda la naturaleza. Si quieres saber cómo recolectarla, Kokosamu, ahí presente, puede decírtelo." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_012", "hash": "A28C478C36164777", "target": "Luego, debes tener presentes las ranuras de materia. Las armas y armaduras tienen cada una cierto número de estas ranuras, y eso determina cuántas materias pueden alojar." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_013", "hash": "5FF9AFC9873F1F0D", "target": "Las armas y armaduras tienen cada una cierto número de estas ranuras, y eso determina cuántas materias pueden alojar. Norrrmalmente, un objeto no puede alojar más materias de las ranuras que tiene. Sin embargo, como casi todo en esta vida, hay ciertas... excepciones." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_014", "hash": "B0289C6EA4283495", "target": "Pero esta clase de conocimientos es para más adelante. Cuando tengas más experiencia, quizá quieras sacarle el tema al maestro Mutamix." },
-    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_015", "hash": "41359E3DD991BA98", "target": "¡Venga, en marcha, y feliz engarrrce!" }
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_000", "hash": "8A191B8EDCF95DC2", "target": "¡Hola! Veo que tú también eres <if(gnum4,artesana,artesano)>." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_001", "hash": "93B4E078ECA77DF5", "target": "¿Te interesa aprender a engarzar materia en el equipo? Si quieres, estaré encantada de enseñarrrte." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_010", "hash": "7B33BE86841FE523", "target": "¿Empezamos? Antes de engarzar nada, hay algo imporrrtante que debes conocer, las ranuras de materia." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_011", "hash": "FB5B005856BC47CF", "target": "Lo primero es la materia carbonizada. Es el catalizador que hace falta para engarrrzar materia, y se encuentra en la naturaleza. Si quieres recolectarla, pregúntale a Kokosamu, el de ahí." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_012", "hash": "A28C478C36164777", "target": "Fíjate también en cuántas ranuras tienen las armas y las armaduras. De eso depende cuántas materias puedes engarzar en cada pieza." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_013", "hash": "5FF9AFC9873F1F0D", "target": "Cada arma o armadura tiene un número de ranuras para engarzar materia. Norrrmalmente, solo puedes engarzar una por ranura. Aunque, como todo en esta vida, eso tiene sus... excepciones." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_014", "hash": "B0289C6EA4283495", "target": "Pero eso queda para más adelante. Cuando tengas más experiencia, puedes preguntarle a mi maestro, Mutamix." },
+    { "gameKey": "quest/006/SubWil501_00639#TEXT_SUBWIL501_00639_FHOBHAS_015", "hash": "41359E3DD991BA98", "target": "¡Venga, en marcha! ¡Y buen engarrrce!" }
   ]
 }

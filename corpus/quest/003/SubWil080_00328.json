@@ -8,11 +8,11 @@
     { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_DADANEN_003", "hash": "0E0E0128B9683779", "target": "Busca a Drunken Stag y entrégale este aviso. No puedo esperar más." },
     { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_DRUNKENSTAG_010", "hash": "491C8A6F7EC8D856", "target": "¿Qué quieres? ¿Eh? ¿La mercancía de Dadanen?" },
     { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_DRUNKENSTAG_011", "hash": "6514D82B9EA02AE2", "target": "Que mande todos los avisos que quiera, que no va a cambiar nada." },
-    { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_DRUNKENSTAG_012", "hash": "D0CD23DA15594AC8", "target": "La Compañía ha cerrado las minas por un incidente en las galerías de abajo. Ni idea de lo que ha pasado." },
+    { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_DRUNKENSTAG_012", "hash": "D0CD23DA15594AC8", "target": "La Compañía ha cerrado las minas por algo que ha pasado ahí abajo, en los túneles." },
     { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_DRUNKENSTAG_013", "hash": "A2952A97FC362520", "target": "Y lo que más me jode es que perdí un buen cargamento ahí al lado con todo el jaleo..." },
     { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_SEQ_00", "hash": "A7B5C235CD8723EE", "target": "Dadanen quiere que lleves un mensaje a las Minas de Campanacobre." },
-    { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_SEQ_01", "hash": "EDAF54E0EE7A0B88", "target": "Dadanen aún no ha recibido el cargamento de las Minas de Campanacobre y está perdiendo la paciencia. Lleva el último aviso de Dadanen a Drunken Stag, el minero al que contrató para traerle la mercancía." },
+    { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_SEQ_01", "hash": "EDAF54E0EE7A0B88", "target": "Dadanen aún no ha recibido el cargamento de las Minas de Campanacobre y está perdiendo la paciencia. Lleva el <ennoun(EventItem,3,2000368,1,1)> a Drunken Stag, el minero al que contrató para traerle la mercancía." },
     { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_SEQ_02", "hash": "891DB393623D3C02", "target": "Drunken Stag no puede hacer nada. La Compañía ha cerrado las minas por un incidente en las profundidades. Eso sí, dice que perdió un cargamento aquí cerca..." },
-    { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_TODO_00", "hash": "905E723AC8C86548", "target": "Entregar el último aviso de Dadanen a Drunken Stag" }
+    { "gameKey": "quest/003/SubWil080_00328#TEXT_SUBWIL080_00328_TODO_00", "hash": "905E723AC8C86548", "target": "Entregar el <ennoun(EventItem,3,2000368,1,1)> a Drunken Stag" }
   ]
 }

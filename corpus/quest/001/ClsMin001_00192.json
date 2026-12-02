@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_0", "hash": "AACC7EE7AD3D43C9", "target": "<if(gnum4,Bienvenida,Bienvenido)> al Gremio de Mineros, <if(gnum4,aventurera,aventurero)>. Aquí nos reunimos quienes buscamos las riquezas que esconde la tierra." },
-    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_1", "hash": "87637A92503C2076", "target": "Con pico y almádena, los mineros trabajamos la roca y la tierra para que nos entreguen minerales, fósiles, piedras preciosas y más." },
-    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_2", "hash": "3F3E14497B5A88BE", "target": "Si está pensando en unirse al gremio, ha llegado en buen momento: buscamos gente. ¡A quienes tienen buen ojo y espalda para aguantar les aguardan grandes riquezas!" },
+    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_1", "hash": "87637A92503C2076", "target": "Con pico y almádena, los mineros abrimos la tierra y la roca para extraer minerales, fósiles y piedras preciosas, entre otras cosas." },
+    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_2", "hash": "3F3E14497B5A88BE", "target": "Si quiere unirse al gremio, ha llegado en buen momento. Estamos buscando aprendices. ¡Con buen ojo y fuerza para cavar, puede hacer fortuna!" },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_Q1_000_1", "hash": "870AD3E12AC1D226", "target": "¿Deseas unirte al Gremio de Mineros?" },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_A1_000_1", "hash": "6D3282171E750B2D", "target": "Sí" },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_A2_000_1", "hash": "7F66CEE1B28A68DC", "target": "No" },
@@ -12,11 +12,11 @@
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_11", "hash": "54FF95A9CA804DEB", "target": "En fin, cada <if(gnum4,una,uno)> con lo suyo, supongo." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_12", "hash": "1BB17D005D430A1E", "target": "Si cambia de parecer, sepa que aquí estaré." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_20", "hash": "B731E28BF7E093A2", "target": "¡Excelente! Un momento... Por lo que veo, lleva poco tiempo de aventuras, ¿verdad? No me pregunte cómo lo sé. Una aprende a reconocerlo con los años. Me temo que aún no reúne los requisitos para entrar." },
-    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_21", "hash": "22A2ECC55C1CBE1B", "target": "Para que se le considere para un puesto en el gremio, primero debe demostrar que se toma su trabajo en serio. En su caso, eso significa dedicar un poco más de tiempo a su ocupación actual." },
-    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_22", "hash": "408B8D6753CF04E2", "target": "Una vez lo haya hecho, le invito a visitarnos de nuevo. Tenga por seguro que seguirá habiendo minerales que extraer cuando llegue ese día." },
+    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_21", "hash": "22A2ECC55C1CBE1B", "target": "Para entrar en el gremio, primero tiene que demostrar que se toma en serio lo que hace. En su caso, le conviene dedicar un poco más de tiempo a su ocupación actual." },
+    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_22", "hash": "408B8D6753CF04E2", "target": "Cuando tenga más experiencia, vuelva a visitarnos. Descuide, para entonces aún quedarán minerales que extraer." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_SYSTEM_000_23", "hash": "3D65BF2047E87E22", "target": "Antes de adoptar otra disciplina, debes completar la misión de nivel 10 de tu clase inicial." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_30", "hash": "52F57D3F2E62C1D5", "target": "Una decisión de la que no se arrepentirá. ¡Acaba de dar su primer paso hacia la fortuna!" },
-    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_31", "hash": "ACE025E0C83CA432", "target": "Al contemplar las tierras que rodean Ul'dah, se le perdonaría a cualquiera pensar que la región está yerma de oportunidades, pero bajo la superficie el panorama no podría ser más distinto. ¡Allí yacen vetas de cobre, plata y oro sin medida!" },
+    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_31", "hash": "ACE025E0C83CA432", "target": "A juzgar por las tierras que rodean Ul'dah, aquí parece que hay poco que sacar. ¡Pero bajo el suelo hay vetas interminables de cobre, plata y oro!" },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_32", "hash": "957FC3DBA7115095", "target": "Desde que se asentó en Thanalan, la gente ha aprovechado estos enormes yacimientos. De ellos nació una minería floreciente, que sostiene la prosperidad de nuestra tierra." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_33", "hash": "0D9F4F904BED2EE1", "target": "La minería tal como la conocemos le debe mucho a un suceso de hace siglo y medio: la Fiebre del mitrilo." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_34", "hash": "A232799874C963B9", "target": "Nunca había llegado tanta gente al sultanato. Venían de cerca y de lejos, soñando con dar con el gran filón. Lo que encontraron fue muy distinto." },
@@ -25,6 +25,6 @@
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_37", "hash": "15BD635A98232513", "target": "Cuando ya no pudieron más, los trabajadores fundaron el Gremio de Mineros para mejorar sus condiciones y defender el oficio." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_38", "hash": "4A016FAA327972FC", "target": "Desde entonces enseñamos a trabajar en la mina como es debido, para evitar accidentes y cuidar el entorno." },
     { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_39", "hash": "6BD6CC010557C708", "target": "Confío en que ahora comprenda mejor lo que hacemos. Solo queda inscribir su nombre en nuestro registro." },
-    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_40", "hash": "2D66B50835E4CFBB", "target": "Cuando esté <if(gnum4,lista,listo)> para hacerlo, hable conmigo de nuevo. Le guiaré por el procedimiento de inscripción." }
+    { "gameKey": "quest/001/ClsMin001_00192#TEXT_CLSMIN001_00192_LINETTE_000_40", "hash": "2D66B50835E4CFBB", "target": "Cuando esté <if(gnum4,lista,listo)>, vuelva a hablar conmigo. Le ayudaré a inscribirse." }
   ]
 }

@@ -2,8 +2,8 @@
   "conversation": "quest/049/KinGla401_04989",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SEQ_00", "hash": "D9197CC39ADFCC85", "target": "El recolector de pelo canoso te mira con admiración." },
-    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SEQ_01", "hash": "F19D2B5E0E964565", "target": "El recolector te para para contarte que se retira del oficio. Quiere que ocupes su puesto en la Botica de Shunye. No te da muchos detalles, pero te asegura que allí se trabaja a gusto y que merece la pena. Encontrarás al dueño al fondo del mercado, donde atiende a sus clientes y, con un poco de suerte, a quien venga a pedirle trabajo." },
+    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SEQ_00", "hash": "D9197CC39ADFCC85", "target": "El recolector canoso te observa con atención." },
+    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SEQ_01", "hash": "F19D2B5E0E964565", "target": "El recolector está a punto de jubilarse y te propone que tomes el relevo en la Botica de Shunye. Dice que allí se trabaja a gusto y que merece la pena. Habla con el dueño al fondo del mercado de Wachumeqimeqi." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SEQ_02", "hash": "9AA70818B5942241", "target": "Shunye te recibe con amabilidad y te explica que en su botica vende plantas y piedras para cuidar la salud. Últimamente escasean los materiales de calidad y eso se nota en las ventas. Tu oferta de ayuda parece animarlo, pero en ese momento os interrumpe Uvlo, un Viera que ha venido de Othard a conocer a los Shetona. Al veros a los dos, a Shunye se le ocurre poneros a prueba. Tendrás que buscar los mejores materiales que puedas encontrar en Tural." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_TODO_00", "hash": "13465A2AE8E0484A", "target": "Hablar con Shunye" },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_OLDLAND04989_000_000", "hash": "1A2734AF489333AE", "target": "Por la pinta que tienes, diría que eres <if(gnum4,una recolectora de primera,un recolector de primera)>. ¿Me equivoco?" },
@@ -22,9 +22,9 @@
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_015", "hash": "629512A121D5F577", "target": "Para todo eso necesito plantas y minerales con propiedades poco comunes. Algunos dirían que son incluso mágicas. Solo se los compro a recolectores de confianza que saben elegir bien." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_016", "hash": "AB390952202F136E", "target": "El problema es que últimamente apenas me entra género, y así cuesta llenar las estanterías. Como verá, ahora mismo no tengo mucho donde elegir." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_017", "hash": "150B76B87A5486D3", "target": "Ah, ya veo. Ropli me habló de usted. ¿Ha venido a ofrecerme su ayuda?" },
-    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_018", "hash": "FA510B58BF21B405", "target": "Se lo agradezco mucho, <split(<string(gstr1)>, ,1)>. Espero que nos vaya bien trabajando juntos." },
-    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_UVLO_000_019", "hash": "587FF40F8EA51C04", "target": "(-???-)Disculpe, ¿es usted el dueño de la tienda? ¿Es cierto que es Shetona?" },
-    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_020", "hash": "8C15EDD9487D7458", "target": "Así es. ¿Qué le trae por la Botica de Shunye?" },
+    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_018", "hash": "FA510B58BF21B405", "target": "Se lo agradezco mucho, <split(<string(gstr1)>, ,1)>. Bueno, voy a contarle en qué consiste el trabajo..." },
+    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_UVLO_000_019", "hash": "587FF40F8EA51C04", "target": "(-???-)Disculpe, ¿es esta la tienda que regenta un Shetona?" },
+    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_020", "hash": "8C15EDD9487D7458", "target": "Qué pregunta tan curiosa. Soy Shetona, sí, así que supongo que ha venido al lugar indicado." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_UVLO_000_021", "hash": "CFFE400B4C82B47A", "target": "Me llamo Uvlo Gahjewesfv. Vengo de Kuguma, una aldea del continente oriental de Othard." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_UVLO_000_022", "hash": "1ECB454040611DD2", "target": "Andaba por los Tres Grandes Continentes para conocer mundo cuando oí hablar de un pueblo de Tural muy parecido a los Viera." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_UVLO_000_023", "hash": "088A67D0038CE644", "target": "Quería conocerlos mejor, así que cogí el primer barco que salía hacia aquí. Al llegar al puerto pregunté dónde podía encontrar a algún Shetona y me mandaron a su tienda." },
@@ -38,7 +38,7 @@
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_031", "hash": "BD4A53628570CF0E", "target": "Disculpe la interrupción, <split(<string(gstr1)>, ,1)>. ¿Por dónde íbamos...? Ah, sí. Antes de empezar a trabajar, ¿le importaría que le hiciera una pequeña prueba?" },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_032", "hash": "BC04F0E61FB0BEEE", "target": "Y a usted también, claro. Si todavía quiere trabajar aquí." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_UVLO_000_033", "hash": "EE5B496C8BC41686", "target": "¡Por supuesto! Dígame qué tengo que hacer y me pongo ahora mismo." },
-    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_034", "hash": "57BE39DEB3CEDAA6", "target": "Bien, la tarea es sencilla. Tráiganme algo que pueda vender en la tienda. Así veré cómo se las apañan los dos." },
+    { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SHUNYE_000_034", "hash": "57BE39DEB3CEDAA6", "target": "Pues hagamos la prueba. Tráiganme algo que pueda vender en la tienda. Así veré cómo se las apañan los dos." },
     { "gameKey": "quest/049/KinGla401_04989#TEXT_KINGLA401_04989_SYSTEM_000_035", "hash": "0EFBE8677341EBE2", "target": "Ya puedes hacer entregas para la Botica de Shunye en Wachumeqimeqi. Habla con Shunye para empezar." }
   ]
 }

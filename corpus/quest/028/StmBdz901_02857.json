@@ -2,16 +2,16 @@
   "conversation": "quest/028/StmBdz901_02857",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_SEQ_00", "hash": "F4951635E909C5BD", "target": "Algo lleva un tiempo dando la lata a Raganher." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_TODO_00", "hash": "F0D25856B8D115D4", "target": "Explorar los lugares indicados y abatir a los wamouracampae de peste que aparezcan" },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_SEQ_00", "hash": "F4951635E909C5BD", "target": "Raganher está preocupado por lo que ocurre en el pueblo." },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_TODO_00", "hash": "F0D25856B8D115D4", "target": "Revisar los lugares indicados y abatir a los <sheet(BNpcName,5875,2)> que aparezcan" },
     { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_TODO_01", "hash": "DC560ADC6D63F697", "target": "Hablar con Raganher" },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_000", "hash": "1C7858FC3AC20EEB", "target": "Ah, eres de esa gente aventurera. Si buscas trabajo, llegas en buen momento." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_001", "hash": "B928E711E9DDD08A", "target": "¿Has visto bichos por aquí? ¿Grandes? Tenemos una plaga de wamouracampae, y esos malditos se reproducen más rápido que conejos en celo." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_100_001", "hash": "A08F6A869E958606", "target": "¿Crees que podrías encargarte de ellos? Suelen esconderse en la maleza." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_002", "hash": "A6241436717DC807", "target": "Nos harías un gran favor si te deshicieras de esos malditos wamouracampae. Suelen esconderse en la maleza." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_010", "hash": "05BD5353CC0AB5BB", "target": "¿Acabaste con todos? Bendito seas, <if(gnum4,señora,señor)>. Quizá ahora por fin podamos cultivar algo en este pedrusco yermo." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_011", "hash": "317A2797A2139189", "target": "Ya es bastante duro aquí arriba, en las montañas, con vientos fríos soplando todo el año, matando cualquier cosa que ose brotar de la tierra. Añádele esos malditos bichos y tienes la receta del desastre." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_012", "hash": "79168634537A40F3", "target": "Tampoco es que quedemos muchos para labrar la tierra. Con los garleanos llevándose a cualquiera capaz de levantar una azada o cavar un hoyo, pronto no quedará nadie." },
-    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_013", "hash": "9D1C9BBB3371F85B", "target": "Pero no te preocupes lo más mínimo, <if(gnum4,muchacha,muchacho)>. Si estas montañas no han podido con nosotros en todos estos años, me da que ya no lo hará nada." }
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_000", "hash": "1C7858FC3AC20EEB", "target": "Anda, ¿te dedicas a la aventura? Si se te da bien luchar, ¿podrías echarle una mano al pueblo?" },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_001", "hash": "B928E711E9DDD08A", "target": "Parece que las wamouras pusieron huevos por todo el pueblo. Ahora no paran de salir larvas de entre los matorrales. ¡Vamos a acabar rodeados!" },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_100_001", "hash": "A08F6A869E958606", "target": "¿Puedes acabar con ellas? Suelen esconderse en los matorrales." },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_002", "hash": "A6241436717DC807", "target": "Nos harías un gran favor si te deshicieras de esas larvas. Busca en los matorrales." },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_010", "hash": "05BD5353CC0AB5BB", "target": "¿Has acabado con todas? No sé cómo agradecértelo. Aquí arriba, entre montañas, sopla un viento helado todo el año. Apenas crece nada." },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_011", "hash": "317A2797A2139189", "target": "Cosechamos lo justo para ir tirando. Como esos bichos hubieran llegado a los cultivos, no nos habrían dejado ni una espiga." },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_012", "hash": "79168634537A40F3", "target": "De mozo me gané cierto nombre como mercenario, pero contra los años no se puede luchar. El Imperio se llevó a todos los jóvenes a la guerra. ¿Será que los pueblos también se hacen viejos y se mueren?" },
+    { "gameKey": "quest/028/StmBdz901_02857#TEXT_STMBDZ901_02857_RAGANHER_000_013", "hash": "9D1C9BBB3371F85B", "target": "En fin, no te voy a cansar con mis penas. Gracias por ayudarnos. Al menos ahora tenemos un poco de esperanza." }
   ]
 }

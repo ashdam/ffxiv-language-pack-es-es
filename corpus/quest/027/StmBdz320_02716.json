@@ -2,18 +2,18 @@
   "conversation": "quest/027/StmBdz320_02716",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_SEQ_00", "hash": "5B26E3DF94953599", "target": "Un profundo ceño ensombrece el rostro de Misago." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_SEQ_00", "hash": "5B26E3DF94953599", "target": "Misago tiene el ceño fruncido." },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_00", "hash": "CF33071EA71C96D7", "target": "Obtener <lower(<sheet(EventItem,2002102,9)>)>" },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_01", "hash": "BCD3CE0DD7C56078", "target": "Obtener <ennoun(EventItem,3,2002103,2,1)>" },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_02", "hash": "842412D27873C959", "target": "Obtener <lower(<sheet(EventItem,2002104,9)>)>" },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_03", "hash": "CBD012006B545F83", "target": "Entregar los objetos solicitados a Misago" },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_000", "hash": "B6D1D8F6947BDCB8", "target": "¿<if(gnum4,Una aventurera,Un aventurero)>? ¡Loados sean los kami! Necesito que hagas una cosa por mí." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_001", "hash": "73CC430FD8CA4D45", "target": "Verás, mi marido ha caído enfermo y está postrado en cama. Como no vuelva pronto al trabajo, nos veremos en apuros. Para acelerar su recuperación, quiero prepararle un buen guiso contundente y necesito tu ayuda para reunir algunos ingredientes." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_002", "hash": "8CBBABFA002B443C", "target": "Tráeme un puñado de <ennoun(EventItem,3,2002103,3,1)> de las que crecen al norte de aquí, tres lonjas de carne de gedan isleño y algo de hierba marina carmesí de la isla de Zekki." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_003", "hash": "40E4B7FDE89088D8", "target": "Las <ennoun(EventItem,3,2002103,3,1)> se encuentran al norte de aquí, igual que los gedan isleños. Para conseguir la hierba marina carmesí, sin embargo, tendrás que viajar a la isla de Zekki." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_100_010", "hash": "953E6C0411389259", "target": "Ah, bienvenido de vuelta. ¿Has podido encontrar todo lo que te pedí?" },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_010", "hash": "E718AC6B169CC2A9", "target": "¡Fantástico! Ahora solo me queda echar todo esto a una olla y dejar que los ingredientes se guisen." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_011", "hash": "1E1CF940391C648E", "target": "Aunque el pescado que capturamos aquí es excelente, comer lo mismo un día sí y otro también no es precisamente sano. Una dieta equilibrada debe incluir carne y verduras variadas." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_012", "hash": "068CA20F1F4C59FF", "target": "Gracias, <if(gnum4,señora,señor)>. ¡Espero que con la comida que has reunido mi marido recupere todas sus fuerzas en un santiamén!" }
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_000", "hash": "B6D1D8F6947BDCB8", "target": "¡Alabados sean los kami! Justo buscaba a alguien como tú. ¿Puedes hacerme un favor?" },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_001", "hash": "73CC430FD8CA4D45", "target": "Mi marido ha caído enfermo y no puede levantarse de la cama. Si no vuelve pronto al trabajo, nos veremos en apuros. Quiero prepararle un guiso de los que levantan a un muerto. ¿Me ayudas a buscar los ingredientes?" },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_002", "hash": "8CBBABFA002B443C", "target": "Tráeme unas <ennoun(EventItem,3,2002103,2,1)> de las que crecen al norte de aquí, tres <ennoun(EventItem,3,2002104,3,1)> y un poco de hierba marina carmesí de la isla de Zekki." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_003", "hash": "40E4B7FDE89088D8", "target": "Las <ennoun(EventItem,3,2002103,2,1)> crecen al norte del pueblo, donde también encontrarás gedan isleños. Para la hierba marina carmesí tendrás que ir a la isla de Zekki." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_100_010", "hash": "953E6C0411389259", "target": "¡Ya estás de vuelta! ¿Has encontrado todo lo que te pedí?" },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_010", "hash": "E718AC6B169CC2A9", "target": "¡Estupendo! Ahora lo echo todo a la olla y lo dejo hacer a fuego lento. Ya verás cómo mi marido se repone enseguida." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_011", "hash": "1E1CF940391C648E", "target": "Aquí pescamos cosas buenísimas, pero tampoco es sano comer siempre lo mismo. De vez en cuando hay que comer algo de carne y de verdura." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_012", "hash": "068CA20F1F4C59FF", "target": "Gracias por traerme todo esto. ¡Ojalá le siente bien el guiso y recupere las fuerzas en un santiamén!" }
   ]
 }
