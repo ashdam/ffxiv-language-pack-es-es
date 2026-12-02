@@ -2,21 +2,21 @@
   "conversation": "quest/027/StmBdz422_02745",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_SEQ_00", "hash": "E737A404EADEFFC0", "target": "Gyoei, de la Mansión Yuzuka, busca un aventurero con la fortaleza necesaria para llevar a cabo su encargo." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_TODO_00", "hash": "7F07ACF2A57C19D9", "target": "Hablar con el magatsu koja y derrotar a cuantos enemigos aparezcan" },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_SEQ_00", "hash": "E737A404EADEFFC0", "target": "Gyoei, de la Mansión Yuzuka, busca a alguien que sepa pelear." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_TODO_00", "hash": "7F07ACF2A57C19D9", "target": "Hablar con el magatsu koja y abatir a los enemigos que aparezcan" },
     { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_TODO_01", "hash": "A7EC64321A232F4E", "target": "Hablar con el magatsu koja" },
     { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_TODO_02", "hash": "1FC72EF8405B5E2A", "target": "Obtener el <ennoun(EventItem,3,2002253,1,1)>" },
     { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_TODO_03", "hash": "5618670B4BEBF360", "target": "Entregar el <ennoun(EventItem,3,2002253,1,1)> a Gyoei" },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_000", "hash": "013565404ADA83F4", "target": "¡Es usted <if(gnum4,la aventurera,el aventurero)> de aspecto más fuerte que he visto en todo el día! De fuerza sobrada, de temple firme. Tengo un encargo que quisiera pedirle." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_001", "hash": "FFBFE224563E95D5", "target": "Permítame que le explique. Hace unos días paseaba cerca de la gran puerta que hay justo detrás de nuestra mansión. Ya se imaginará mi sorpresa cuando me atacó un koja descomunal, grande y redondo como la panza de un goobbue. Escapé sin un rasguño, pero el maldito bicho se largó con mi bolsa." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_002", "hash": "1E184CFE60F1A6C7", "target": "Esos revoltosos koja siempre nos complican la vida a los Namazu. ¿Podría ir a tener unas palabras con ellos? No conozco otra forma de recuperar mi bolsa. Y, si no la devuelven, tiene mi permiso para ponerse tan bruto como quiera." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_003", "hash": "63A0F39826C77B2D", "target": "¿Podría ir a tener unas palabras con esos revoltosos koja? No conozco otra forma de recuperar mi bolsa. Y, si no la devuelven, tiene mi permiso para ponerse tan bruto como quiera." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_000", "hash": "013565404ADA83F4", "target": "¡A usted se le ve con fuerzas de sobra, sí, sí! ¿Me haría un favor?" },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_001", "hash": "FFBFE224563E95D5", "target": "El otro día iba junto al portón que hay detrás de la mansión y, de repente, se me echó encima un koja enorme, redondo como la panza de un goobbue. Salí de allí sin un rasguño, pero el muy canalla se quedó con mi monedero." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_002", "hash": "1E184CFE60F1A6C7", "target": "Esos koja no paran de fastidiarnos, pero robar ya es pasarse de la raya. ¿Podría ir a pedirle que me devuelva el monedero? Si se niega, no se corte en darle su merecido." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_003", "hash": "63A0F39826C77B2D", "target": "¿Puede pedirle al koja que me devuelva el monedero? Si no quiere, dele un escarmiento, sí, sí." },
     { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_BIGCOJA02745_000_010", "hash": "8961BA3D56A0E7D5", "target": "\\<gruñido> \\<gruñido> \\<gruñido>" },
     { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_BIGCOJA02745_000_011", "hash": "6A2C9DFEE6D14543", "target": "\\<gruñido> \\<gruñido> \\<gruñido>" },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_SYSTEM_000_012", "hash": "01D40F069972C5D2", "target": "El magatsu koja dirige la mirada hacia el río Único. Quizá lo que buscas se halle en esa dirección." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_100_020", "hash": "DE1155B1FFE61D57", "target": "¿Castigó a esos koja por lo que hicieron? ¿Los escarmentó, los zurró?" },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_020", "hash": "D8124E88566EE283", "target": "Bueno, pues muchas gracias. ¡Y ha recuperado mi bolsa! Ya casi había perdido la esperanza." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_021", "hash": "C9CC9266B78CD553", "target": "Ojalá sus palabras los apacigüen una temporada. Los Namazu no podemos soportar mucho más acoso de sus... cabezas." },
-    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_022", "hash": "DE0B8AB986F18433", "target": "Este dinero no me vino fácil. Nació de mi trabajo. De mi sudor y mis lágrimas. Me esforcé mucho recogiendo flores. Poniéndolas en remojo y sazonándolas. Se las vendo y se las sirvo a la gente de aquí, y todos los que las compran las alaban. Le agradezco lo que ha hecho hoy." }
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_SYSTEM_000_012", "hash": "01D40F069972C5D2", "target": "El magatsu koja mira hacia el río Único. Quizá por allí esté lo que buscas." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_100_020", "hash": "DE1155B1FFE61D57", "target": "Y bien, ¿le ha dado su merecido al koja?" },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_020", "hash": "D8124E88566EE283", "target": "¡Y encima ha recuperado mi monedero! Ya casi lo daba por perdido. Muchas gracias, sí, sí." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_021", "hash": "C9CC9266B78CD553", "target": "A ver si así nos dejan en paz una temporada. Los Namazu ya tenemos bastante con que nos den la lata a todas horas." },
+    { "gameKey": "quest/027/StmBdz422_02745#TEXT_STMBDZ422_02745_GYOEI_000_022", "hash": "DE0B8AB986F18433", "target": "Ese dinero me ha costado sudor y lágrimas. Recojo flores, las pongo en remojo, las aliño y se las vendo a la gente de aquí. ¡A todos les encantan! Muchas gracias por habérmelo devuelto." }
   ]
 }

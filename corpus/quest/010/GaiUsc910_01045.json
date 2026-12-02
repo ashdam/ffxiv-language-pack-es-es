@@ -2,18 +2,18 @@
   "conversation": "quest/010/GaiUsc910_01045",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_00", "hash": "09DBDF3EFA4183C4", "target": "Memezofu vuelve a necesitar reactivos con urgencia." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_01", "hash": "DC6AFFA866D7039F", "target": "Memezofu necesita un par de <ennoun(EventItem,3,2000790,2,1)> para seguir fabricando medicina. Abate a unos arimanes para conseguir el reactivo." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_02", "hash": "03FF8A5685A818EB", "target": "Ya tienes dos <ennoun(EventItem,3,2000790,2,1)>. Hazlas llegar a manos de Memezofu." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_03", "hash": "04E510FBB5F3B143", "target": "Memezofu comenta que basta un poco del reactivo para curar muchísimas heridas, pero el alquimista es muy consciente de que una onza de prevención vale una ponze de cura." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_TODO_00", "hash": "558EBD72050E765A", "target": "Abatir a los arimanes y obtener sus córneas" },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_TODO_01", "hash": "5BB987C2600F7CAB", "target": "Entregar las <ennoun(EventItem,3,2000790,2,1)> a Memezofu" },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_000", "hash": "7B4D115383E83067", "target": "Me repugna pedir más a quien ya ha hecho tanto, pero pocas veces tengo la suerte de conocer a un aventurero tan de fiar." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_001", "hash": "AA9B81AC558EC01A", "target": "Los vientos del cambio soplan sin cesar aquí en el frente, avivando las llamas de la guerra para que consuman cada vez más rápido mi reserva de reactivos." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_002", "hash": "83741E54156434C3", "target": "En concreto, ahora mismo tengo una necesidad urgente de <ennoun(EventItem,3,2000790,2,1)>, y me temo que no tengo a nadie más a quien pedírselo. ¿Podría molestarle para que me las consiga?" },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_DUMMY_000_000", "hash": "3605E201301ECBF2", "target": "Abatir a dos arimanes y conseguir dos <ennoun(EventItem,3,2000790,2,1)>." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_010", "hash": "FE637368E7873155", "target": "¡Magnífico! Justo el reactivo que pedí. Su aspecto dista mucho de ser apetecible, lo reconozco, pero confíe en que su eficacia medicinal lo compensa con creces." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_020", "hash": "5634FF16937018C4", "target": "Esta pequeña muestra bastará para sintetizar una buena cantidad de coagulante, que sirve para detener las hemorragias." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_021", "hash": "6BEF4324D35309A6", "target": "No me queda sino esperar que el fin del derramamiento de sangre llegue antes que el fin del ungüento." }
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_00", "hash": "09DBDF3EFA4183C4", "target": "Memezofu vuelve a estar en apuros por falta de ingredientes." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_01", "hash": "DC6AFFA866D7039F", "target": "Para seguir preparando remedios, Memezofu necesita dos <sheet(EventItem,2000790,2)>. Abate a los <sheet(BNpcName,242,2)> para conseguirlas." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_02", "hash": "03FF8A5685A818EB", "target": "Ya tienes las dos <sheet(EventItem,2000790,2)>. Llévaselas a Memezofu." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_03", "hash": "04E510FBB5F3B143", "target": "Con un poco de ese ingrediente, Memezofu podrá preparar suficiente coagulante para tratar muchas heridas. Aunque, como bien sabe, más vale prevenir que curar." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_TODO_00", "hash": "558EBD72050E765A", "target": "Abatir a los <sheet(BNpcName,242,2)> y recoger sus córneas" },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_TODO_01", "hash": "5BB987C2600F7CAB", "target": "Entregar las <sheet(EventItem,2000790,2)> a Memezofu" },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_000", "hash": "7B4D115383E83067", "target": "Me sabe mal pedirle otro favor después de todo lo que ha hecho, pero cuesta encontrar <if(gnum4,a una aventurera,a un aventurero)> de tanta confianza." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_001", "hash": "AA9B81AC558EC01A", "target": "Aquí en el frente, por muchos ingredientes que consiga, los gasto enseguida. Y conforme arrecia la lucha, menos me duran." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_002", "hash": "83741E54156434C3", "target": "Me urgen dos <sheet(EventItem,2000790,2)> y no tengo a nadie más a quien pedírselas. ¿Podría conseguírmelas?" },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_DUMMY_000_000", "hash": "3605E201301ECBF2", "target": "Abatir a dos <sheet(BNpcName,242,2)> y recoger dos <sheet(EventItem,2000790,2)>." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_010", "hash": "FE637368E7873155", "target": "¡Magnífico! Justo lo que le pedí. No tienen buena pinta, lo admito, pero son un ingrediente estupendo para preparar remedios." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_020", "hash": "5634FF16937018C4", "target": "Con tan poca cosa podré preparar coagulante de sobra para cortar muchas hemorragias." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_021", "hash": "6BEF4324D35309A6", "target": "Solo espero que la guerra se acabe antes que el remedio." }
   ]
 }

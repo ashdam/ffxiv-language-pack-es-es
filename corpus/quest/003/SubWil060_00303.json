@@ -9,7 +9,7 @@
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_CICIDOA_000_5", "hash": "8B6F7D0C30C259CE", "target": "Disculpe que le haga perder el tiempo con mis recados. Le agradezco de veras la ayuda." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_10", "hash": "4A3D8DDE4C230FDA", "target": "Como Cicidoa no venga pronto, se le va a pasar el punto a esta preciosidad..." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_11", "hash": "D8FAECDFCE88C416", "target": "Ah, ¿viene usted a llevarse esta delicia? Le aseguro que a cualquiera con buen paladar se le haría la boca agua." },
-    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_12", "hash": "10623F7F551CFF3A", "target": "Aquí tiene la calabaza. Espero que sea del agrado de Roger." },
+    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_12", "hash": "10623F7F551CFF3A", "target": "Aquí tiene la calabaza. Espero que a Roger le guste." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_13", "hash": "3CFFB539D227A41A", "target": "Por aquí escasean los productos frescos, así que siempre nos llueven los pedidos." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_14", "hash": "08A9555F4890F086", "target": "¿Sabe llegar al Cofre y el Ataúd? Queda al noroeste, al otro lado del puente. Busque el sitio donde descansan los obreros de la zona." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_ROGER_000_50", "hash": "C44784A9BE68A5D3", "target": "¿Algo de beber, <if(gnum4,muchacha,muchacho)>? ¡A este precio no vas a encontrar mejor cerveza ni mejores licores!" },
@@ -20,7 +20,7 @@
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_SEQ_01", "hash": "576838E69C705AE6", "target": "Cicidoa le debe un favor a Roger y quiere corresponderle con una calabaza que ha comprado en las Plantaciones Reales. Lleva el recibo de compra a Gagari." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_SEQ_02", "hash": "4A860F2DC0AE420B", "target": "La calabaza de las plantaciones es tan oronda como prometían. Entrégasela a Roger en el Cofre y el Ataúd." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_SEQ_03", "hash": "B45702CDE180F206", "target": "Roger te agradece que hayas traído la calabaza. Cree que a sus clientes les vendría bien comer un poco de todo. Ya se verá qué les parece el cambio de menú." },
-    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_TODO_00", "hash": "8B98105279868E8F", "target": "Presentar el recibo de compra a Gagari" },
-    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_TODO_01", "hash": "B4B77B805FEE6D1C", "target": "Entregar la calabaza de las plantaciones a Roger" }
+    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_TODO_00", "hash": "8B98105279868E8F", "target": "Entregar el <ennoun(EventItem,3,2000199,1,1)> a Gagari" },
+    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_TODO_01", "hash": "B4B77B805FEE6D1C", "target": "Llevar la <ennoun(EventItem,3,2000238,1,1)> a Roger" }
   ]
 }

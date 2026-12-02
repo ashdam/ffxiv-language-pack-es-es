@@ -3,12 +3,12 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_SEQ_00", "hash": "8CCFD34D83CC4D85", "target": "Yubli quiere que vayas a por especias.<br><br>※Ten en cuenta que la dificultad de esta misión se ha ajustado a tu nivel actual. Además, no podrás avanzar en ella con una clase o job distinto del que tenías al aceptarla." },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_00", "hash": "DCE3329E5B8B2880", "target": "Recolectar achiote de Ihuyka cerca del Puente de Puyhu" },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_01", "hash": "15E96E847F63B437", "target": "Entregar el achiote de Ihuyka a Wawkesa" },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_00", "hash": "DCE3329E5B8B2880", "target": "Recolectar <sheet(EObjName,2014510,0)> cerca del Puente de Puyhu" },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_01", "hash": "15E96E847F63B437", "target": "Entregar las <sheet(EventItem,2003729,2)> a Wawkesa" },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_02", "hash": "8FEEA75078CD7834", "target": "Hablar con Yubli" },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_000", "hash": "4CF3299EC2B5472A", "target": "El restaurante de Wawkesa marcha de maravilla. A los clientes les encanta que cocine al gusto de cada uno. El problema es que, cuando se queda sin ingredientes, no siempre puede preparar lo que le piden." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_001", "hash": "A169F9375CBE1689", "target": "Justo acaba de gastar la última pizca de una especia que usa mucho. Crece en Kozama'uka, pero hay un buen trecho hasta allí y casi nadie tiene tiempo de ir a buscarla." },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_002", "hash": "382EBC71321168D6", "target": "Siento darte la lata, pero ¿puedes recoger achiote de Ihuyka para Wawkesa? Con tres ramitas debería tener semillas de sobra. Llévaselas cuando las tengas." },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_002", "hash": "382EBC71321168D6", "target": "Siento darte la lata, pero ¿puedes recoger tres <sheet(EventItem,2003729,2)> para Wawkesa? De ahí sacará semillas de sobra. Llévaselas cuando las tengas." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_WAWKESA_000_010", "hash": "1533FACE23CF183D", "target": "Anda, me han dicho que vas a traerme achiote fresco. Gracias por echarme una mano." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_WAWKESA_100_020", "hash": "D6C7CACE5EDAAD5E", "target": "Anda, qué rápido. ¿Ya tienes el achiote?" },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_WAWKESA_000_020", "hash": "4A3452F47859E750", "target": "Este es. ¡Y del bueno!" },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_WAWKESA_000_023", "hash": "D8AD4858968C5370", "target": "En fin, gracias por darte la caminata para traérmelo. Dale las gracias a Yubli también, ¿eh?" },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_WAWKESA_000_030", "hash": "C00F681DD3AC7730", "target": "Con un buen puñado de achiote, podré prepararles a los de Yak T'el platos que les sepan a casa. Gracias otra vez por la ayuda." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_040", "hash": "59141858CF3D7E6A", "target": "¿Has podido recoger el achiote? Seguro que Wawkesa se ha alegrado." },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_041", "hash": "39361CBC716080FA", "target": "Por lo visto, Wawkesa aprendió recetas de todas partes cuando era cocinero en Shaaloani. Tiene su gracia que ahora las prepare aquí para unos comensales tan distintos." },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_041", "hash": "39361CBC716080FA", "target": "Por lo visto, Wawkesa aprendió recetas de todas partes cocinando para los mineros de Shaaloani. Quién le iba a decir que acabaría preparándolas aquí para gente tan distinta." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_042", "hash": "7F46DB53801A18FB", "target": "Gracias, <split(<string(gstr1)>, ,1)>. Te aviso si Wawkesa se queda sin especias otra vez. Y con los platos tan ricos que pone, ¡igual es antes de lo que crees!" }
   ]
 }

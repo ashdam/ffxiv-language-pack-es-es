@@ -3,20 +3,20 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_SEQ_00", "hash": "DC45A6C69B54DF16", "target": "<colortype(508)><edgecolortype(509)> Sincronización de misión<edgecolortype(0)><colortype(0)><br>Nesh Ohr tiene algo que pedirte." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_TODO_00", "hash": "909ED21753462F92", "target": "Apostarse en el lugar indicado y abatir al padre de los dragones acorazados" },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_TODO_00", "hash": "909ED21753462F92", "target": "Esperar en el lugar indicado y abatir al <sheet(BNpcName,11015,0)>" },
     { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_TODO_01", "hash": "910EFE00B641A8C0", "target": "Informar a Nesh Ohr" },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_000", "hash": "FB44106C50BD8F2C", "target": "Acércate, pequeño. He de preguntarte: ¿halló su fin a tus manos una lastimosa cría de dragón?" },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_000", "hash": "FB44106C50BD8F2C", "target": "Acércate, pequeña criatura. Sentí que una de nuestras crías moría poco después de salir del huevo. Dime, ¿fuiste tú quien le dio muerte?" },
     { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_Q1_000_001", "hash": "1CCC756ECB63398F", "target": "¿Qué vas a decir?" },
     { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_A1_000_001", "hash": "84993E31B1EFD689", "target": "Sí." },
     { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_A1_000_002", "hash": "00DBE5996E645492", "target": "Quizá..." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_002", "hash": "FFDB2FB21F0CF197", "target": "Aunque no encuentro en mi corazón el modo de agradecértelo, tampoco te reprenderé. La pequeña habría sufrido cada instante de vida... como todos nosotros, aunque algunos tormentos se sobrellevan más fácilmente." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_004", "hash": "41B926DF5D805F29", "target": "Si quieres evitar más sufrimiento inútil, te ruego que busques a mi congénere acorazado junto al lago poco profundo. Demasiado tiempo lleva revolcándose en un odio que ya no tiene cura." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_005", "hash": "0D0F949055BFAE40", "target": "Aguarda a la orilla del agua, y él te encontrará." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_010", "hash": "C03B589616396DB6", "target": "... Así que está hecho. Oí su grito de agonía." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_011", "hash": "F43ACFF7313D7E48", "target": "Su linaje era el más fuerte de los dragones acorazados, dotado de caparazones como la piedra. Mas ni siquiera ellos fueron inmunes a la embestida de los demonios de metal." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_012", "hash": "6DEE460BB3345607", "target": "Bastó uno solo para arrasar su nido. Aún ahora, su terrible figura perdura en mi mente: las cuatro fauces que devoraban bajo un sudario de acero..." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_013", "hash": "B4039A08A6BA8268", "target": "Y a los pocos que escaparon de la carnicería, la vida no les ha regalado sino desesperación. Ansían venganza, aunque nuestro enemigo hace mucho que abandonó este lugar." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_014", "hash": "A1EE14802E8811D3", "target": "Como has presenciado, ahora se entregan con harta facilidad a la violencia indiscriminada... Mas, ay, eso solo aviva el fuego de su culpa; jamás lo apaga." },
-    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_015", "hash": "924F8A86AC7DD351", "target": "No; me temo que solo la muerte tiene ese poder." }
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_002", "hash": "FFDB2FB21F0CF197", "target": "No puedo darte las gracias por ello, mas tampoco te lo reprocho. Aquella cría estaba condenada a sufrir. Si tienes tanta destreza, quizá puedas concederle también el descanso a uno de mis hermanos." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_004", "hash": "41B926DF5D805F29", "target": "Si accedes, aguarda a orillas del lago al noroeste de aquí. El <sheet(BNpcName,11015,0)> acabará por advertir tu presencia y te desafiará." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_005", "hash": "0D0F949055BFAE40", "target": "Espera junto al lago, al noroeste. No tardará en encontrarte." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_010", "hash": "C03B589616396DB6", "target": "Ya veo que lo has hecho. Su último rugido se oyó desde aquí. Al fin descansa." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_011", "hash": "F43ACFF7313D7E48", "target": "Él y los suyos tenían las escamas duras como la piedra, más que ningún otro dragón. Gracias a ellas, podían hacer frente a los demonios de metal." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_012", "hash": "6DEE460BB3345607", "target": "Y bastó uno solo para reducir su nido a cenizas. Aún tengo grabada la imagen de aquella arma de acero y sus cuatro fauces..." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_013", "hash": "B4039A08A6BA8268", "target": "Apenas duró el asedio. Unos pocos lograron huir hasta aquí. No alcanzas a imaginar su desesperación..." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_014", "hash": "A1EE14802E8811D3", "target": "Y a su padre, la vergüenza de la derrota y el dolor de no haber podido salvarlos acabaron por hacerle arremeter contra cualquiera que se cruzara en su camino." },
+    { "gameKey": "quest/043/AktKzj005_04341#TEXT_AKTKZJ005_04341_NESHOHR_100_015", "hash": "924F8A86AC7DD351", "target": "Creí que nadie podría poner fin a su agonía. Y entonces llegaste tú, pequeña criatura. Te doy las gracias." }
   ]
 }

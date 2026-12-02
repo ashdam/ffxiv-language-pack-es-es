@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_SEQ_00", "hash": "CE31F47FEE83AF92", "target": "<colortype(508)><edgecolortype(509)> Sincronización de misión<edgecolortype(0)><colortype(0)><br>Kipeshpe busca a alguien de paso que pueda echarle una mano." },
-    { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_TODO_00", "hash": "89BD83EEDEAA9A6D", "target": "Entregar el nopal recién cortado y las tunas recién recogidas a Nikawtenhe" },
-    { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_TODO_01", "hash": "A66B11FAD141B33B", "target": "Entregar el nopal recién cortado y las tunas recién recogidas a Tsanaya" },
+    { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_TODO_00", "hash": "89BD83EEDEAA9A6D", "target": "Entregar el <sheet(EventItem,2003598,0)> y el <sheet(EventItem,2003597,0)> a Nikawtenhe" },
+    { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_TODO_01", "hash": "A66B11FAD141B33B", "target": "Entregar el <sheet(EventItem,2003598,0)> y el <sheet(EventItem,2003597,0)> a Tsanaya" },
     { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_TODO_02", "hash": "5B84F383E4F4F693", "target": "Hablar con Kipeshpe" },
     { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_KIPESHPE_000_001", "hash": "67AA0DF2A6A3B7CF", "target": "No te había visto antes por aquí. ¿Estás de paso? Antes de que sigas tu camino, ¿me echas una mano?" },
     { "gameKey": "quest/051/KinGze003_05121#TEXT_KINGZE003_05121_KIPESHPE_000_003", "hash": "D5E49CF0CAFF5795", "target": "Es poca cosa. Solo hay que llevar unos nopales y unas tunas." },

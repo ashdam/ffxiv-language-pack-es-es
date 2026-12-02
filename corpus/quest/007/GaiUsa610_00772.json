@@ -2,12 +2,12 @@
   "conversation": "quest/007/GaiUsa610_00772",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_SEQ_00", "hash": "5D8FCC2044BD5E5A", "target": "Aedoc, la cocinera de Molino de la Cantera, tiene un problema en los fogones." },
-    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_SEQ_01", "hash": "B92D069366D06414", "target": "Aedoc se ha quedado sin salsa de Mun<-->Tuy y teme que se le venga abajo la moral a la guarnición si sirve la cena sin ese condimento. Ve a las Bodegas de Mun<-->Tuy y pídele una botella a Erimmont." },
-    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_SEQ_02", "hash": "1CE2D5507C985434", "target": "Según Erimmont, la próxima tanda de salsa de Mun<-->Tuy terminará de fermentar enseguida. Está por ver si estará lista antes de que unos soldados muertos de hambre y locos por las judías se coman a Aedoc…" },
+    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_SEQ_00", "hash": "5D8FCC2044BD5E5A", "target": "Aedoc, la cocinera del Molino de la Cantera, tiene una crisis en los fogones." },
+    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_SEQ_01", "hash": "B92D069366D06414", "target": "Aedoc se ha quedado sin salsa de Mun<-->Tuy y teme que los guardias se le amotinen si sirve la cena sin ella. Ve a las Bodegas de Mun<-->Tuy y pídele una <ennoun(EventItem,3,2000611,1,1)> a Erimmont." },
+    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_SEQ_02", "hash": "1CE2D5507C985434", "target": "Según Erimmont, a la salsa de Mun<-->Tuy le falta poco para terminar de fermentar. A ver si está lista antes de que los guardias, muertos de hambre y locos por las habas, se coman a Aedoc…" },
     { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_TODO_00", "hash": "78EF1DFB41BC7539", "target": "Hablar con Erimmont" },
     { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_AEDOC_000_000", "hash": "220DC8AE8A58BE0A", "target": "¡Llega en el mejor momento! ¡Estamos en plena crisis! ¿Que qué crisis? ¿Ve esta <ennoun(EventItem,3,2000611,1,1)>? ¡Está <italic(1)>vacía<italic(0)>! ¡No queda ni una gota!" },
-    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_AEDOC_000_001", "hash": "05CC6B18079ED289", "target": "¡<italic(1)>Claro<italic(0)> que es una crisis! ¡Como la cena les sepa a poco a los guardias, acabarán apuntándome a mí con las lanzas! ¿Podría ir a las Bodegas de Mun<-->Tuy y pedirle un poco de salsa a Erimmont? ¡Salve a esta pobre cocinera!" },
+    { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_AEDOC_000_001", "hash": "05CC6B18079ED289", "target": "¡<italic(1)>Claro<italic(0)> que es una crisis! ¡Como les sirva una cena sosa a los guardias, acabarán apuntándome a mí con las lanzas! ¿Podría ir a las Bodegas de Mun<-->Tuy y pedirle un poco de salsa a Erimmont? ¡Salve a esta pobre cocinera!" },
     { "gameKey": "quest/007/GaiUsa610_00772#TEXT_GAIUSA610_00772_ERIMMONT_000_010", "hash": "8F55C65D845FD6A5", "target": "¿Otra vez se ha quedado Aedoc sin salsa? \\<suspiro> Le tengo dicho que haga pedidos más grandes, pero ni caso. Paciencia, <if(gnum4,amiga,amigo)>. A la próxima tanda le queda poco." }
   ]
 }

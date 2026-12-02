@@ -8,14 +8,14 @@
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_WARIN_000_4", "hash": "A84CDB4F8F79F32B", "target": "Y claro, esos bichos se han instalado en un túnel que cavamos <italic(1)>nosotros<italic(0)> para darse un festín de mena. ¡Si hasta les llevamos la comida a la puerta!" },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_WARIN_000_5", "hash": "E69FC9224CB689D6", "target": "Pero eso se acabó. En el túnel verás una grieta estrecha donde se esconden los coblyns. Usa este cúmulo de mena de plata para hacerlos salir y acaba con ellos." },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_WARIN_000_10", "hash": "8C664853163FE35B", "target": "¡Bien hecho! No va a ser fácil mantener el túnel libre de coblyns, pero al menos los vagones podrán pasar tranquilos durante un tiempo." },
-    { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_WARIN_000_11", "hash": "E3917C53CEF53FD1", "target": "Si deja de llegar mineral, salimos perdiendo tanto la Compañía Minera Amajina e Hijos como toda Ul'dah. Estas vías son la arteria que abastece a la ciudad." },
+    { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_WARIN_000_11", "hash": "E3917C53CEF53FD1", "target": "Si deja de llegar mineral, salimos perdiendo todos, de la Compañía Minera Amajina e Hijos a la propia Ul'dah. Estas vías son las arterias de la ciudad." },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_WARIN_000_12", "hash": "CD3DEA4720FDBEAB", "target": "Ojalá tuviéramos más <if(gnum4,mujeres,hombres)> como tú para echar una mano." },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_POP_MESSAGE", "hash": "48F4BF21BA4ABEAC", "target": "En el túnel empieza a oírse un leve repiqueteo de patas..." },
-    { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_SEQ_00", "hash": "625E4602AEAA6169", "target": "Warin busca a alguien que acabe con los coblyns que atacan los vagones cargados de mineral." },
+    { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_SEQ_00", "hash": "625E4602AEAA6169", "target": "Warin busca a alguien que acabe con los <ennoun(BNpcName,3,575,2,1)> que atacan los vagones cargados de mineral." },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_SEQ_01", "hash": "A9ADB13AD4A07A9D", "target": "Un grupo de coblyns ataca los vagones cargados de mineral en un túnel al sur de la Estación de la Maleza Negra. Usa el cúmulo de mena de plata que te ha dado Warin para atraer a los coblyns y acabar con ellos." },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_SEQ_02", "hash": "B0177D0EB7B0B390", "target": "Has librado el túnel de los coblyns. Los próximos cargamentos podrán pasar sin peligro. Vuelve a la Estación de la Maleza Negra y avisa a Warin." },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_SEQ_03", "hash": "D69B4E6ABE296C36", "target": "Gracias a ti, seguirá llegando mineral para alimentar a la insaciable Ul'dah." },
-    { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_TODO_00", "hash": "1F3B4647241E21F9", "target": "Atraer a los coblyns y acabar con ellos" },
+    { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_TODO_00", "hash": "1F3B4647241E21F9", "target": "Atraer a los <ennoun(BNpcName,3,575,2,1)> y acabar con ellos" },
     { "gameKey": "quest/003/SubWil064_00307#TEXT_SUBWIL064_00307_TODO_01", "hash": "618ECF20B3170F57", "target": "Informar a Warin" }
   ]
 }

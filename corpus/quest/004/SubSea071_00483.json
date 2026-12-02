@@ -3,18 +3,18 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_SEQ_00", "hash": "E49D94DAD18DFF7D", "target": "Arenlona está en un aprieto." },
-    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_SEQ_01", "hash": "9171C4E80FF429DC", "target": "Arenlona te pide que rocíes la lavanda de Althyk con néctar de pulgón para atraer a las pequeñas mariquitas. Después, aplástalas hasta llenar tres frascos de vísceras de mariquita." },
+    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_SEQ_01", "hash": "9171C4E80FF429DC", "target": "Arenlona te pide que rocíes la lavanda de Althyk con néctar de pulgón para atraer a las <ennoun(BNpcName,3,49,2,1)>. Después, aplasta las que hagan falta para reunir tres <ennoun(EventItem,3,2000439,2,1)>." },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_SEQ_02", "hash": "CB0CB9273DE838F2", "target": "Ya tienes las vísceras de mariquita que te pidió Arenlona. Llévaselas." },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_SEQ_03", "hash": "50E1CDA2EC609408", "target": "Como las mariquitas se comen a los pulgones, Arenlona cree que sus vísceras servirán para ahuyentarlos. Insiste en que todo esto es muy científico." },
-    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_TODO_00", "hash": "DF6CCC3BA97DB207", "target": "Rociar la lavanda de Althyk con néctar de pulgón y conseguir tres frascos de vísceras de mariquita" },
+    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_TODO_00", "hash": "DF6CCC3BA97DB207", "target": "Rociar la lavanda de Althyk con néctar de pulgón y conseguir tres <ennoun(EventItem,3,2000439,2,1)>" },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_TODO_01", "hash": "396BB24CFA8FC0F7", "target": "Entregar las vísceras de mariquita a Arenlona" },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_0", "hash": "E0F542CFAEDB5534", "target": "¿Te apetece sumarte al avance imparable de la ciencia?" },
-    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_1", "hash": "F68786168AF6D1A0", "target": "¡Lo que estoy preparando puede revolucionar la horticultura! Imagínate un líquido que echas sobre los cultivos y mantiene las plagas a raya." },
+    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_1", "hash": "F68786168AF6D1A0", "target": "¡Lo que estoy preparando puede revolucionar la horticultura! Imagínate un líquido que, con solo rociarlo sobre el cultivo, mantiene las plagas a raya." },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_2", "hash": "F407FD632ED3566E", "target": "Lo único que necesito son unas mariquitas y alguien que las aplaste." },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_3", "hash": "BC53C7C7EC8C0A28", "target": "Las mariquitas no se resisten a los pulgones. Busca lavanda de Althyk y échale un poco de néctar de pulgón. ¡Vendrán en tropel directas al matadero!" },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_10", "hash": "1AB2EA2E725E0845", "target": "Cuando tengas los tres frascos de vísceras de mariquita, vuelve a verme." },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_11", "hash": "989800E9D0CF7437", "target": "Es de cajón. Los pulgones tienen pavor a las mariquitas. Si los cultivos huelen a sangre de mariquita, los parásitos no se acercarán. ¡Estamos manipulando las leyes de la naturaleza!" },
-    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_12", "hash": "C1B29087E5281EDE", "target": "Claro que también podríamos dejar a las mariquitas en paz y que siguieran protegiendo los cultivos como siempre. Pero ¿dónde estaría la ciencia?" },
+    { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_ARENLONA_000_12", "hash": "C1B29087E5281EDE", "target": "Claro que también podríamos dejar que las mariquitas siguieran protegiendo los cultivos como siempre, sin aplastarlas para sacarles las vísceras. Pero ¿dónde estaría la ciencia?" },
     { "gameKey": "quest/004/SubSea071_00483#TEXT_SUBSEA071_00483_POP_MESSAGE", "hash": "0CB5B29843F18ADF", "target": "¡Percibes una presencia hostil!" }
   ]
 }

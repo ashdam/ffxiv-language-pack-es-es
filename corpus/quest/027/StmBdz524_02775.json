@@ -3,19 +3,19 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_SEQ_00", "hash": "850E7B6B2663A58C", "target": "Ogodei tiene un favor que pedirte." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_00", "hash": "91E98DEF89C3441E", "target": "Obtener <ennoun(EventItem,3,2002295,2,1)> de los mamuts" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_00", "hash": "91E98DEF89C3441E", "target": "Obtener <ennoun(EventItem,3,2002295,2,1)> de los <ennoun(BNpcName,3,5781,2,1)>" },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_01", "hash": "84693B2419106B10", "target": "Obtener <ennoun(EventItem,3,2002296,2,1)>" },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_02", "hash": "1639883CEBADD64D", "target": "Entregar las <ennoun(EventItem,3,2002295,2,1)> y las <ennoun(EventItem,3,2002296,2,1)> a Ogodei" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_000", "hash": "DA1EDBECDD9D8AEA", "target": "<if(gnum4,Señora,Señor)>, ¿tienes un momento? Si es así, ¿podrías echarme una mano?" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_001", "hash": "53242BE5350A02EA", "target": "Un nuevo pequeño está a punto de unirse a nuestra familia y quiero hacerle una manta para abrigarlo. Pero no puedo alejarme mucho de aquí, pues debo vigilar a su madre." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_002", "hash": "2F274648F4D47A43", "target": "¿Podría pedirte que consigas la materia prima con la que hacer la manta? Al noreste de aquí hay una manada de mamuts. Caza tres y tráeme sus pieles." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_003", "hash": "D80507F4AEFB71F2", "target": "También te pediría que recojas unas <ennoun(EventItem,3,2002296,2,1)>. Las usaré para hacer una mezcla de curtido. Se encuentran en las tierras del norte, al pie de los arbustos que crecen allí." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_004", "hash": "21FEAA513C78F74E", "target": "En cuanto las tengas, vuelve rápido, por favor. Estoy seguro de que el bebé llegará pronto y espero recibirlo en este mundo con una manta." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_000", "hash": "DA1EDBECDD9D8AEA", "target": "<if(gnum4,Señora,Señor)>, ¿tienes un momento para echarme una mano?" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_001", "hash": "53242BE5350A02EA", "target": "Estamos a punto de tener un pequeño más en la familia. Quiero hacerle una manta para que no pase frío. El problema es que tengo que quedarme cerca para cuidar de su madre." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_002", "hash": "2F274648F4D47A43", "target": "¿Puedes conseguirme lo que necesito para hacerla? Al noreste hay una manada de <ennoun(BNpcName,3,5781,2,1)>. Caza tres y tráeme sus pieles." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_003", "hash": "D80507F4AEFB71F2", "target": "También voy a necesitar <ennoun(EventItem,3,2002296,2,1)> para curtir las pieles. Las encontrarás al pie de los arbustos que crecen al norte." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_004", "hash": "21FEAA513C78F74E", "target": "En cuanto tengas todo, vuelve rápido, por favor. El pequeño tiene que estar al caer y me gustaría tener lista la manta cuando nazca." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_005", "hash": "3D76EA1D71BD19CF", "target": "Necesito que me traigas tres <ennoun(EventItem,3,2002295,3,1)> y unas <ennoun(EventItem,3,2002296,2,1)> para curtirlas." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_010", "hash": "2181BC0CC6DBB069", "target": "¿Tienes todo lo que necesito?" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_011", "hash": "00A8C4B1F943A104", "target": "¡Fantástico! Con esto le haré al pequeño una manta que lo proteja del mordisco del viento y de las noches gélidas." },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_011", "hash": "00A8C4B1F943A104", "target": "¡Estupendo! Con esto puedo hacerle una manta al pequeño para que no pase frío con el viento y las heladas de la noche." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_012", "hash": "B81530A34AAA984B", "target": "Varias veces al año, un frío glacial azota la Estepa y se cobra la vida de nuestras crías. \\<suspiro> La pérdida de un cordero recién nacido siempre es tremendamente trágica." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_013", "hash": "AF97F5B9171D5FB4", "target": "¿Hm? Ah, sí. Cuando digo «pequeño», no me refiero al mío, claro. ¡Jajaja! Disculpa. Quizá debí mencionar ese pequeño detalle antes." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_014", "hash": "B6769972FD3F0346", "target": "Aun así, tu gesta no es menos noble, pues gracias a ti este corderillo llevará sin duda una vida larga y maravillosa." }
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_014", "hash": "B6769972FD3F0346", "target": "En todo caso, me has hecho un gran favor. Gracias a ti, este corderillo tendrá una vida larga y feliz." }
   ]
 }

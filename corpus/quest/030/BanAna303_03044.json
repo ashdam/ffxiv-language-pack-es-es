@@ -3,13 +3,13 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_SEQ_00", "hash": "BD2E948674FEC5A9", "target": "La próxima tarea de Eshana no es para estómagos delicados.<br><br>※Ten en cuenta que la dificultad de esta misión se ha ajustado a tu nivel actual. Además, no podrás avanzar con una clase o un job distintos de los que tenías al aceptarla." },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_TODO_00", "hash": "435621C3F9E06743", "target": "Inspeccionar el lugar indicado y abatir las babosas que aparezcan" },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_TODO_00", "hash": "435621C3F9E06743", "target": "Inspeccionar el lugar indicado, abatir a la <sheet(BNpcName,7018,0)> y acabar con las babosas que aparezcan" },
     { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_TODO_01", "hash": "C067F4E1748774C0", "target": "Informar a Eshana" },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_000", "hash": "F5EBA79F6EAD1C4B", "target": "Eres un verdadero alivio para la vista, amiga mía. Sss..." },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_001", "hash": "E23A769E29F520ED", "target": "Nuestras exploradoras tuvieron hace poco la desgracia de avistar una babosa monstruosa cerca de Bosque Sombrío. Su assspecto grotesco y su baba corrosiva... bastan para hacer vomitar a cualquiera. Sss..." },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_002", "hash": "F226D1E23161C9B7", "target": "Hay que ocuparse de ellas, pero me avergüenza confesar que los Guardianes no están hechos para combatirlas. Su mera visión basta para que la mayoría tenga arcadas. Y quienes logran acercarse quedan marcadas para siempre por su babeo ácido. Sss..." },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_003", "hash": "815C184F84D6F30D", "target": "Por favor, te lo suplico: ve a Bosque Sombrío y líbranos de esta lacra en la tierra. Sss..." },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_010", "hash": "C1A52FE3A62C8657", "target": "¿Está hecho, entonces? ¿Ya no queda la babosa? Sss..." },
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_011", "hash": "D454AB030D5AF8B9", "target": "Tienes mi más humilde agradecimiento. Si los Guardianes encontraran otra, puedes estar segura de que te llamaremos de nuevo. Sss..." }
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_000", "hash": "F5EBA79F6EAD1C4B", "target": "¡Qué alegría verte, <if(gnum4,amiga mía,amigo mío)>! Sss..." },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_001", "hash": "E23A769E29F520ED", "target": "Nuestras exploradoras han tenido la desgracia de avistar una babosa monstruosa cerca del <sheet(PlaceName,2621,0)>. Entre el assspecto grotesco y esa baba corrosiva, a cualquiera se le revuelve el estómago." },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_002", "hash": "F226D1E23161C9B7", "target": "Hay que ocuparse de ellas, pero me avergüenza decir que a casi todas las nuestras les entran arcadas con sssolo verlas. Y a las que consiguen acercarse, la baba ácida les deja cicatrices para siempre." },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_003", "hash": "815C184F84D6F30D", "target": "Ve al <sheet(PlaceName,2621,0)>, te lo sssuplico. Líbranos de esa abominación." },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_010", "hash": "C1A52FE3A62C8657", "target": "¿Has acabado ya con la babosssa?" },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_011", "hash": "D454AB030D5AF8B9", "target": "Te doy las gracias de corazón. Si nos topamos con otra, ten por ssseguro que volveremos a llamarte." }
   ]
 }

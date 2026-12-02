@@ -2,16 +2,16 @@
   "conversation": "quest/010/GaiUsc809_01033",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_00", "hash": "FFF98347D8CF1DD2", "target": "Nortmoen quiere reclutar tu ayuda para levantar la moral de sus tropas." },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_01", "hash": "4FE919D079F9D6A6", "target": "Con ganas de levantar la moral de sus tropas, Nortmoen te pide que traigas relucientes <ennoun(EventItem,3,2000784,2,1)>." },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_02", "hash": "A21FE7CD3C88A9D0", "target": "Has conseguido el número solicitado de <ennoun(EventItem,3,2000784,2,1)>. Entrégaselas a Nortmoen." },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_03", "hash": "9493E065CFB2DAEF", "target": "Nortmoen se pone insólitamente eufórico al ver las sombrillas, regodeándose de malicioso placer ante la idea de la posible envidia de su hermano." },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_TODO_00", "hash": "0B5AC3B6EAF0AB6A", "target": "Abatir a las avispas de mar y obtener sus sombrillas" },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_TODO_01", "hash": "94DE5A8E319F792F", "target": "Entregar las <ennoun(EventItem,3,2000784,2,1)> a Nortmoen" },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_000", "hash": "C47F03B1CB12D37A", "target": "Si te apetece ayudar a nuestra causa, te pediría que dieras caza a unas avispas de mar y trajeras sus sombrillas para que nos las comamos." },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_001", "hash": "DC0A27CE04A2474C", "target": "Nuestro peor enemigo sobre estos muros es la moral por los suelos, y un auténtico sabor de Limsa ayuda a recordarnos por qué luchamos." },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_010", "hash": "B36ABE10BC93EC4F", "target": "Imagino que vienes con mis <ennoun(EventItem,3,2000784,2,1)>... a menos que hayas cambiado de bando y se las hayas dado a mi hermano, claro." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_00", "hash": "FFF98347D8CF1DD2", "target": "Nortmoen necesita tu ayuda para levantar la moral de sus tropas." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_01", "hash": "4FE919D079F9D6A6", "target": "Para animar a sus tropas, Nortmoen te pide ocho <sheet(EventItem,2000784,2)>. Puedes conseguirlas cazando <sheet(BNpcName,360,2)> en la Lengua de la Serpiente." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_02", "hash": "A21FE7CD3C88A9D0", "target": "Ya tienes las ocho <sheet(EventItem,2000784,2)>. Llévaselas a Nortmoen." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_SEQ_03", "hash": "9493E065CFB2DAEF", "target": "A Nortmoen se le ilumina la cara al ver las sombrillas. Parece que disfruta imaginando la cara de envidia que pondrá su hermano." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_TODO_00", "hash": "0B5AC3B6EAF0AB6A", "target": "Abatir a las <sheet(BNpcName,360,2)> y recoger sus <sheet(EventItem,2000784,2)>" },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_TODO_01", "hash": "94DE5A8E319F792F", "target": "Entregar las <sheet(EventItem,2000784,2)> a Nortmoen" },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_000", "hash": "C47F03B1CB12D37A", "target": "¿Me echas una mano? Ve a la Lengua de la Serpiente, caza unas cuantas <sheet(BNpcName,360,2)> y tráenos sus sombrillas para la cena." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_001", "hash": "DC0A27CE04A2474C", "target": "Lo peor que nos puede pasar aquí arriba es que se nos venga abajo la moral. Comer algo que nos recuerde a Limsa también nos recuerda por qué luchamos." },
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_010", "hash": "B36ABE10BC93EC4F", "target": "¿Me traes las <sheet(EventItem,2000784,2)>? No me digas que te has cambiado de bando y se las has dado a mi hermano." },
     { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_020", "hash": "AEA404323E53C000", "target": "¡Vaya, vaya! ¡Menuda pesca, sí señor!" },
-    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_021", "hash": "5F2186A2B06A3F92", "target": "¡Jaja! ¡Espléndido! ¡Esta noche nos daremos un festín de medusa mientras mi envidioso pez de hermano se traga sus lágrimas! ¡Será glorioso!" }
+    { "gameKey": "quest/010/GaiUsc809_01033#TEXT_GAIUSC809_01033_NORTMOEN_000_021", "hash": "5F2186A2B06A3F92", "target": "¡Ja, ja! ¡Esta noche nos damos un festín de medusas! Y a mi hermano, de la rabia que le va a dar, solo le van a quedar los ojos para llorar." }
   ]
 }

@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_00", "hash": "12258195541F9C79", "target": "Ademar se ha quedado a oscuras y necesita ayuda." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_01", "hash": "BE59409E9601549F", "target": "Ademar se ha quedado sin aceite para la linterna y así no puede buscar oro de noche. Para que tenga luz, debilita a los globos brillantes y atrápalos con sus lámparas." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_01", "hash": "BE59409E9601549F", "target": "Ademar se ha quedado sin aceite para la linterna y así no puede buscar oro de noche. Para que tenga luz, debilita a dos <ennoun(BNpcName,3,2189,2,1)> y atrápalos con las <ennoun(EventItem,3,2000627,2,1)> que te ha dado." },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_02", "hash": "B19222D47822FAA1", "target": "Has conseguido dos <ennoun(EventItem,3,2000628,2,1)>. Llévaselas a Ademar." },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_03", "hash": "EFC6A40BF4E36BE3", "target": "Ademar te da las gracias y vuelve enseguida al tajo. A quien busca oro le queda poco tiempo para la charla." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_TODO_00", "hash": "4CE0098DA67E29C2", "target": "Debilitar a los globos brillantes y atraparlos con las lámparas" },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_TODO_00", "hash": "4CE0098DA67E29C2", "target": "Debilitar a los <ennoun(BNpcName,3,2189,2,1)> y atraparlos con las <ennoun(EventItem,3,2000627,2,1)>" },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_TODO_01", "hash": "0686AC5603340C02", "target": "Entregar las <ennoun(EventItem,3,2000628,2,1)> a Ademar" },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_000", "hash": "07B1F2AFE55C4081", "target": "Échame una mano, <if(gnum4,amiga,amigo)>. No me queda ni gota de aceite para la lámpara y no creo que pueda seguir cavando <if([gnum11<12],<if([gnum11<4],toda la noche,hasta bien entrada la noche)>,<if([gnum11<17],hasta bien entrada la noche,toda la noche)>)>." },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_001", "hash": "E630D441ED4FA1BA", "target": "Yo no lo he probado, pero dicen que si metes uno de esos globos voladores en una de estas lámparas y la cierras, ya tienes luz. Eso sí, igual hay que convencerlo un poquito para que entre, si me entiendes." },
