@@ -7,7 +7,7 @@
     {"gameKey":"LeveString#3","hash":"8E073C914A5BA34C","target":"Elimina a los enemigos indicados."},
     {"gameKey":"LeveString#4","hash":"3F75AA9B7BE2FDFE","target":"Persigue y derrota a los enemigos indicados."},
     {"gameKey":"LeveString#5","hash":"0BF8964B88E74834","target":"Debilita al objetivo y luego cálmalo con <if([lnum1==0],el gesto /soothe,<ennoun(EventItem,3,lnum1,1,1)>)>."},
-    {"gameKey":"LeveString#6","hash":"80B8F6D0DF40D8E3","target":"<if([lnum1==0],Ataca al objetivo,Usa <if([une==<split(<frnoun(EventItem,1,lnum1,1,1)>, ,1)>],una,un)> <ennoun(EventItem,3,lnum1,1,1)>)> para revelar su verdadera forma y luego derrótalo."},
+    {"gameKey":"LeveString#6","hash":"80B8F6D0DF40D8E3","target":"<if([lnum1==0],Ataca al objetivo,Usa <ennoun(EventItem,3,lnum1,1,1)>)> para revelar su verdadera forma y luego derrótalo."},
     {"gameKey":"LeveString#7","hash":"A517598C4062609E","target":"Derrota a todos los objetivos en los lugares indicados."},
     {"gameKey":"LeveString#8","hash":"1974C7A22AFDA811","target":"Reúne todas las páginas perdidas del <italic(1)>Necrologos<italic(0)> y derrota a la criatura que invoquen."},
     {"gameKey":"LeveString#9","hash":"2A2CC274FDB7E830","target":"Usa el gesto /beckon para llevar a <ennoun(BNpcName,3,lnum1,1,1)> al lugar indicado sin que sufra daños."},
