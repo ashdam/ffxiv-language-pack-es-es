@@ -17,6 +17,7 @@
     "Los Serpent Reavers hablan como piratas, sin el siseo de los sahuagines."
   ],
   "register": {
+    "MUGEN": { "corpus": { "conversations": 1, "rows": 51 }, "evidence": [{ "gameKey": "quest/053/FesNyx301_05377#TEXT_FESNYX301_05377_MUGEN_000_095", "lang": "ja", "term": "君" }, { "gameKey": "quest/053/FesNyx301_05377#TEXT_FESNYX301_05377_MUGEN_000_011", "lang": "de", "term": "du" }], "player": "tú", "confidence": "high", "why": "Experto en sueños cercano y amable. A los tres clientes juntos los trata de ustedes." },
     "JYHUHTIA": { "corpus": { "conversations": 11, "rows": 284 }, "evidence": [{ "gameKey": "quest/054/JobXbm101_05491#TEXT_JOBXBM101_05491_JYHUHTIA_000_010", "lang": "ja", "term": "お前" }], "player": "tú", "confidence": "high", "why": "Mentor coloquial. Pronombre japonés directo y tuteo francés." },
     "LOOSEFROX": { "corpus": { "conversations": 11, "rows": 199 }, "evidence": [{ "gameKey": "custom/009/CtsEtcXbmLoosefroxTalk_00992#TEXT_CTSETCXBMLOOSEFROXTALK_00992_LOOSEFROX_000_041", "lang": "ja", "term": "アンタ" }], "player": "tú", "confidence": "high", "why": "Voz coloquial con compuestos goblin. La cercanía se conserva al dirigirse al aprendiz." },
     "LAUDA": { "corpus": { "conversations": 9, "rows": 157 }, "evidence": [{ "gameKey": "quest/054/JobXbm111_05492#TEXT_JOBXBM111_05492_LAUDA_000_145", "lang": "fr", "term": "Pardonnez" }], "player": "usted", "confidence": "high", "why": "Deferencia formal en inglés y japonés. A Guttler lo trata de usted hasta el pacto entre iguales; después, de tú." },
