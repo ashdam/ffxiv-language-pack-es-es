@@ -1,7 +1,7 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 866640,
-  "total": 866810,
+  "translated": 866766,
+  "total": 866809,
   "percent": 100,
   "chars": 63117864,
   "unresolved": 5785,
@@ -9,20 +9,20 @@
     {
       "expansion": null,
       "content": "Interface menus",
-      "translated": 67712,
+      "translated": 67727,
       "total": 67727
-    },
-    {
-      "expansion": null,
-      "content": "Duties and field operations",
-      "translated": 23095,
-      "total": 23095
     },
     {
       "expansion": null,
       "content": "Tutorials and guides",
       "translated": 3059,
       "total": 3059
+    },
+    {
+      "expansion": null,
+      "content": "Collections and customization",
+      "translated": 14848,
+      "total": 14848
     },
     {
       "expansion": null,
@@ -38,15 +38,9 @@
     },
     {
       "expansion": null,
-      "content": "Quests",
-      "translated": 34938,
-      "total": 34938
-    },
-    {
-      "expansion": null,
-      "content": "Character",
-      "translated": 59704,
-      "total": 59704
+      "content": "Floating names",
+      "translated": 110396,
+      "total": 110396
     },
     {
       "expansion": null,
@@ -56,27 +50,27 @@
     },
     {
       "expansion": null,
-      "content": "Collections and customization",
-      "translated": 14848,
-      "total": 14848
-    },
-    {
-      "expansion": null,
-      "content": "Floating names",
-      "translated": 110396,
-      "total": 110396
-    },
-    {
-      "expansion": null,
       "content": "Chat and system messages",
       "translated": 13055,
-      "total": 13056
+      "total": 13055
+    },
+    {
+      "expansion": null,
+      "content": "Quests",
+      "translated": 34938,
+      "total": 34938
     },
     {
       "expansion": null,
       "content": "Dialogue and world lore",
       "translated": 43194,
       "total": 43194
+    },
+    {
+      "expansion": null,
+      "content": "Duties and field operations",
+      "translated": 23095,
+      "total": 23095
     },
     {
       "expansion": null,
@@ -87,7 +81,7 @@
     {
       "expansion": "A Realm Reborn",
       "content": "Quests",
-      "translated": 79072,
+      "translated": 79183,
       "total": 79183
     },
     {
@@ -122,6 +116,12 @@
     },
     {
       "expansion": null,
+      "content": "Character",
+      "translated": 59704,
+      "total": 59704
+    },
+    {
+      "expansion": null,
       "content": "Internal UI catalogs",
       "translated": 2270,
       "total": 2313
@@ -132,7 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 2276,
-      "total": 12707
+      "total": 12708
     },
     {
       "expansion": null,
@@ -151,8 +151,8 @@
       "sheets": [],
       "counts": {
         "total": 304343,
-        "translated": 304232,
-        "pending": 111,
+        "translated": 304343,
+        "pending": 0,
         "stale": 0,
         "excluded": 135,
         "excludedTranslated": 27,
@@ -173,8 +173,8 @@
           ],
           "counts": {
             "total": 264874,
-            "translated": 264763,
-            "pending": 111,
+            "translated": 264874,
+            "pending": 0,
             "stale": 0,
             "excluded": 97,
             "excludedTranslated": 7,
@@ -192,8 +192,8 @@
               ],
               "counts": {
                 "total": 264373,
-                "translated": 264262,
-                "pending": 111,
+                "translated": 264373,
+                "pending": 0,
                 "stale": 0,
                 "excluded": 96,
                 "excludedTranslated": 7,
@@ -284,13 +284,13 @@
                   "sheets": [],
                   "counts": {
                     "total": 77387,
-                    "translated": 77276,
-                    "pending": 111,
+                    "translated": 77387,
+                    "pending": 0,
                     "stale": 0,
                     "excluded": 89,
                     "excludedTranslated": 7,
                     "chars": 10797764,
-                    "percent": 99.9
+                    "percent": 100
                   },
                   "children": [
                     {
@@ -1658,13 +1658,13 @@
                       "sheets": [],
                       "counts": {
                         "total": 21830,
-                        "translated": 21719,
-                        "pending": 111,
+                        "translated": 21830,
+                        "pending": 0,
                         "stale": 0,
                         "excluded": 1,
                         "excludedTranslated": 0,
                         "chars": 3171022,
-                        "percent": 99.5
+                        "percent": 100
                       },
                       "children": [
                         {
@@ -1675,13 +1675,13 @@
                           "sheets": [],
                           "counts": {
                             "total": 21830,
-                            "translated": 21719,
-                            "pending": 111,
+                            "translated": 21830,
+                            "pending": 0,
                             "stale": 0,
                             "excluded": 1,
                             "excludedTranslated": 0,
                             "chars": 3171022,
-                            "percent": 99.5
+                            "percent": 100
                           },
                           "children": [
                             {
@@ -1746,13 +1746,13 @@
                               "sheets": [],
                               "counts": {
                                 "total": 2046,
-                                "translated": 1935,
-                                "pending": 111,
+                                "translated": 2046,
+                                "pending": 0,
                                 "stale": 0,
                                 "excluded": 0,
                                 "excludedTranslated": 0,
                                 "chars": 292380,
-                                "percent": 94.6
+                                "percent": 100
                               },
                               "children": []
                             },
@@ -31386,8 +31386,8 @@
       "sheets": [],
       "counts": {
         "total": 67727,
-        "translated": 67712,
-        "pending": 15,
+        "translated": 67727,
+        "pending": 0,
         "stale": 0,
         "excluded": 1308,
         "excludedTranslated": 356,
@@ -31848,8 +31848,8 @@
           ],
           "counts": {
             "total": 65794,
-            "translated": 65779,
-            "pending": 15,
+            "translated": 65794,
+            "pending": 0,
             "stale": 0,
             "excluded": 1241,
             "excludedTranslated": 334,
@@ -50351,13 +50351,13 @@
               "sheets": [],
               "counts": {
                 "total": 15,
-                "translated": 0,
-                "pending": 15,
+                "translated": 15,
+                "pending": 0,
                 "stale": 0,
                 "excluded": 0,
                 "excludedTranslated": 0,
                 "chars": 2221,
-                "percent": 0
+                "percent": 100
               },
               "children": []
             },
@@ -51650,11 +51650,11 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 13056,
+        "total": 13055,
         "translated": 13055,
-        "pending": 1,
+        "pending": 0,
         "stale": 0,
-        "excluded": 989,
+        "excluded": 990,
         "excludedTranslated": 78,
         "chars": 943527,
         "percent": 100
@@ -51860,14 +51860,14 @@
             "textcommand"
           ],
           "counts": {
-            "total": 721,
+            "total": 720,
             "translated": 720,
-            "pending": 1,
+            "pending": 0,
             "stale": 0,
-            "excluded": 908,
+            "excluded": 909,
             "excludedTranslated": 1,
             "chars": 214859,
-            "percent": 99.9
+            "percent": 100
           },
           "children": [
             {
@@ -51877,14 +51877,14 @@
               "value": "TextCommand",
               "sheets": [],
               "counts": {
-                "total": 721,
+                "total": 720,
                 "translated": 720,
-                "pending": 1,
+                "pending": 0,
                 "stale": 0,
-                "excluded": 908,
+                "excluded": 909,
                 "excludedTranslated": 1,
                 "chars": 214859,
-                "percent": 99.9
+                "percent": 100
               },
               "children": []
             }
