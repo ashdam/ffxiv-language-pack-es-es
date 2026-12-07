@@ -15,7 +15,7 @@
     { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_GRAHATIA_000_007", "hash": "243A38E1C75EA56F", "target": "Quién sabe si Sicard atenderá a razones. Pero solo hablando podrán llegar a un acuerdo." },
     { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_EYNZAHRSLAFYRSYN_000_008", "hash": "A069F12296A5925B", "target": "Ahí estáis. Estábamos esperando que volvierais." },
     { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_ZANTHAEL_000_020", "hash": "4AB8845757575B60", "target": "<if([gnum52>0],<head(<if(gnum4,<sheet(GCRankLimsaFemaleText,gnum52,8)>,<sheet(GCRankLimsaMaleText,gnum52,8)>)>)> <split(<string(gstr1)>, ,2)>,<split(<string(gstr1)>, ,1)>)>, tus compañeros ya están en la sala de mando para dar su informe. ¿Vas a reunirte con ellos?" },
-    { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_SYSTEM_100_010", "hash": "61F58EF8276CD84A", "target": "¿Ir a la sala de mando?" },
+    { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_SYSTEM_100_010", "hash": "61F58EF8276CD84A", "target": "¿Ir a la Sala de mando?" },
     { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_MERLWYB_000_010", "hash": "A86ECE5526967DC1", "target": "Me alegro de volver a veros, amigos. ¿Qué habéis averiguado?" },
     { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_MERLWYB_100_011", "hash": "273DB3B245D9B743", "target": "Así que les robaban los cristales a los kobolds..." },
     { "gameKey": "quest/040/LucKmj108_04014#TEXT_LUCKMJ108_04014_MERLWYB_000_011", "hash": "B396F4E1ACC69F94", "target": "Gracias por aclarar el misterio y por concertar una reunión." },

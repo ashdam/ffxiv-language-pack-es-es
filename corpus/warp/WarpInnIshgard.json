@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_BAMPONCET_000_1", "hash": "A35A74102A2D3434", "target": "Con perdón, <if(gnum4,señorita,señor)>, pero si viene por una habitación, tendré que pedirle que espere." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_BAMPONCET_000_2", "hash": "C74ABF50B99260AF", "target": "¿O hay alguna otra cosa en la que pueda servirle?" },
-    { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_00061_Q1_000_1", "hash": "3420A20D6B6BE49F", "target": "¿Qué desea hacer?" },
+    { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_00061_Q1_000_1", "hash": "3420A20D6B6BE49F", "target": "¿Qué quieres hacer?" },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_A1_000_1", "hash": "EC5C900CD71337FD", "target": "Preguntar por la Novena Nube." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_A1_000_2", "hash": "FE5AA2261713FE22", "target": "Nada." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_BAMPONCET_000_3", "hash": "03DC9E5C49E31892", "target": "Pues verá, <if(gnum4,señorita,señor)>, hay quien dice que Novena Nube es toda una institución en Ishgard. Llevamos aquí más tiempo del que casi nadie alcanza a recordar." },
@@ -12,7 +12,7 @@
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_BAMPONCET_000_5", "hash": "7E50C77F9E39DD9E", "target": "Otros opinan que quien se trague semejante bobada debería pasar una noche en la Bruma." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_BAMPONCET_000_6", "hash": "394D6D160218E97D", "target": "Yo digo que una cama es una cama. Las nuestras me parecen mejores que casi todas, pero no voy a ponerme a competir con nadie para demostrarlo... Ejem, con perdón, <if(gnum4,señorita,señor)>." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_BAMPONCET_000_10", "hash": "68D2320B641E0597", "target": "Muy <if([gnum11<12],<if([gnum11<4],buenas noches,buenos días)>,<if([gnum11<17],buenas tardes,buenas noches)>)> tenga, <if(gnum4,señorita,señor)>. ¿En qué puedo servirle?" },
-    { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_Q2_000_1", "hash": "4902CBB479551115", "target": "¿Qué desea hacer?" },
+    { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_Q2_000_1", "hash": "4902CBB479551115", "target": "¿Qué quieres hacer?" },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_A2_000_1", "hash": "E0DF3AD359C0A605", "target": "Retirarse a una habitación de posada." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_A2_000_3", "hash": "0AACBEC796082D2B", "target": "Preguntar por las normas de la posada." },
     { "gameKey": "warp/WarpInnIshgard#TEXT_WARPINNISHGARD_A2_000_4", "hash": "6E08519881B51700", "target": "Preguntar por la Novena Nube." },
