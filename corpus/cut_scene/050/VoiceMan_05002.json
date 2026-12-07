@@ -480,7 +480,7 @@
     { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004430_SHADOWHUNTER", "hash": "5135E4429C3D309F", "target": "Algo a tener en cuenta, en todo caso. Pero vamos, hay trabajo que hacer." },
     { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004440_ZENOS", "hash": "8E373F0670457176", "target": "Estos juegos sin sangre resultan mal deporte." },
     { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004450_ZENOS", "hash": "76D34AFB6277A475", "target": "Quizá si padre... No. En este cuerpo le soy un extraño." },
-    { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004460_ZENOS", "hash": "2FD4971B7392661A", "target": "Además, solo hay una mano que puede volver a hacerme entero. Mi enemigo... mi amigo..." },
+    { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004460_ZENOS", "hash": "2FD4971B7392661A", "target": "Además, solo hay una mano que puede volver a hacerme entero. Mi <if(gnum4,enemiga,enemigo)>... mi <if(gnum4,amiga,amigo)>..." },
     { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004470_ZENOS", "hash": "630DA8FB80C9CAB0", "target": "Además, solo hay una mano que puede volver a hacerme entero. Mi enemiga... mi amiga..." },
     { "gameKey": "cut_scene/050/VoiceMan_05002#TEXT_VOICEMAN_05002_004480_ZENOS", "hash": "CC267A0D8DFCC489", "target": "No sé qué entretenimiento te ocupa, pero, si no me despejas el camino, entonces tomaré las riendas del destino una vez más." }
   ]

@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_ANTOINAUT_000_1", "hash": "B0103CE376DCE24A", "target": "Bienvenido, viajero. Esta es la humilde posada de Gridania, la Percha." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_ANTOINAUT_000_2", "hash": "A196A4B5A07524EB", "target": "Lo siento muchísimo, pero no puedo darte una habitación sin el permiso expreso de la madre Miounne." },
-    { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_Q1_000_1", "hash": "2A12DA068862C22C", "target": "¿Qué desea hacer?" },
+    { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_Q1_000_1", "hash": "2A12DA068862C22C", "target": "¿Qué quieres hacer?" },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_A1_000_1", "hash": "A323E683A7CA89D6", "target": "Preguntar por la Percha." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_A1_000_2", "hash": "F9F224794AA922B7", "target": "Nada." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_ANTOINAUT_000_3", "hash": "F142AF3B85CFD3DC", "target": "Durante muchos años, los visitantes de nuestra hermosa ciudad han acudido en tropel a nuestro establecimiento, seguros de una cálida acogida." },
@@ -12,7 +12,7 @@
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_ANTOINAUT_000_5", "hash": "3C1FF2F150CB0D22", "target": "Por desgracia, a raíz de la Calamidad y de la escasez que la siguió, nos hemos visto obligados a imponer una estricta política de entrada, por la cual solo los amigos de confianza de Gridania pueden disfrutar de nuestra hospitalidad. Nuestros limitados recursos no dan para más." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_ANTOINAUT_000_6", "hash": "6D05781B943538C2", "target": "Es decir, si deseas hacer uso de nuestras instalaciones, te pedimos que contribuyas a la recuperación de la nación ayudando a nuestra comunidad." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_ANTOINAUT_000_10", "hash": "9A66AF6A9D11F050", "target": "¿En qué podemos ayudarte <if([gnum11<12],<if([gnum11<4],esta noche,esta mañana)>,<if([gnum11<17],hoy,esta noche)>)>?" },
-    { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_Q2_000_1", "hash": "3E2332570F5BFBD9", "target": "¿Qué desea hacer?" },
+    { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_Q2_000_1", "hash": "3E2332570F5BFBD9", "target": "¿Qué quieres hacer?" },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_A2_000_1", "hash": "510974B5CF3DBD84", "target": "Retirarse a una habitación." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_A2_000_2", "hash": "16C3E922E0B2B6E6", "target": "Preguntar por el <colortype(500)><edgecolortype(501)>descanso<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "custom/000/RegFstInnInfo_00022#TEXT_REGFSTINNINFO_00022_A2_000_3", "hash": "EF1527227ABBCE70", "target": "Preguntar por las normas de la posada." },

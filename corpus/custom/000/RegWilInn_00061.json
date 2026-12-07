@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_OTOPAPOTTOPA_000", "hash": "97FC1D77D84CFD62", "target": "<if([gnum11<12],<if([gnum11<4],Buenas noches,Buenos días)>,<if([gnum11<17],Buenas tardes,Buenas noches)>)>, aventurero. ¿Busca alojamiento en el Reloj de Arena?" },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_OTOPAPOTTOPA_001", "hash": "5510E61F99657F1F", "target": "Disculpe, ¿cómo era su nombre? ¿<string(gstr1)>? Mmm... La señora Momodi no me ha comentado nada al respecto. Por desgracia, sin su permiso expreso, no puedo permitirle alojarse." },
-    { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_Q1_000_1", "hash": "8B452A675EE00811", "target": "¿Qué desea hacer?" },
+    { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_Q1_000_1", "hash": "8B452A675EE00811", "target": "¿Qué quieres hacer?" },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_A1_000_1", "hash": "4206D4E13CCE2874", "target": "Preguntar por el Reloj de Arena." },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_A1_000_2", "hash": "0ACE2989B0103EB6", "target": "Nada." },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_OTOPAPOTTOPA_010", "hash": "130BDB4D9E1EB602", "target": "El Reloj de Arena no es sino la posada más famosa de la Calle de los Mercaderes." },
@@ -12,7 +12,7 @@
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_OTOPAPOTTOPA_012", "hash": "BD0D31105D26DD89", "target": "De ser otras las circunstancias, con gusto lo invitaría a hacer uso de nuestras instalaciones. Sin embargo, hemos tenido que aplicar ciertas normas a raíz de la Calamidad y los sinsabores que la siguieron. Solo pueden alojarse quienes han demostrado ser dignos de confianza." },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_OTOPAPOTTOPA_013", "hash": "DFA5969F157B96E8", "target": "Si la señora Momodi lo considera una de esas personas, podrá disfrutar de nuestra hospitalidad cuando guste." },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_OTOPAPOTTOPA_020", "hash": "90A21566ABB99882", "target": "<if([gnum11<12],<if([gnum11<4],Buenas noches,Buenos días)>,<if([gnum11<17],Buenas tardes,Buenas noches)>)>, aventurero. ¿En qué puedo servirle?" },
-    { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_Q2_000_1", "hash": "5038BD547D688EC2", "target": "¿Qué desea hacer?" },
+    { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_Q2_000_1", "hash": "5038BD547D688EC2", "target": "¿Qué quieres hacer?" },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_A2_000_1", "hash": "75B4C2AA0D09A4E6", "target": "Retirarse a una habitación de posada." },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_A2_000_2", "hash": "912A39D9BD900186", "target": "Preguntar por el <colortype(500)><edgecolortype(501)>descanso<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "custom/000/RegWilInn_00061#TEXT_REGWILINN_00061_A2_000_3", "hash": "466DEEF8032B3FCA", "target": "Preguntar por las normas de la posada." },
