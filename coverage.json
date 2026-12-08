@@ -1,6 +1,6 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 866768,
+  "translated": 866784,
   "total": 866811,
   "percent": 100,
   "chars": 63117864,
@@ -14,15 +14,15 @@
     },
     {
       "expansion": null,
-      "content": "Duties and field operations",
-      "translated": 23095,
-      "total": 23095
-    },
-    {
-      "expansion": null,
       "content": "Tutorials and guides",
       "translated": 3059,
       "total": 3059
+    },
+    {
+      "expansion": null,
+      "content": "Collections and customization",
+      "translated": 14848,
+      "total": 14848
     },
     {
       "expansion": null,
@@ -38,15 +38,9 @@
     },
     {
       "expansion": null,
-      "content": "Quests",
-      "translated": 34938,
-      "total": 34938
-    },
-    {
-      "expansion": null,
-      "content": "Character",
-      "translated": 59704,
-      "total": 59704
+      "content": "Floating names",
+      "translated": 110396,
+      "total": 110396
     },
     {
       "expansion": null,
@@ -56,27 +50,27 @@
     },
     {
       "expansion": null,
-      "content": "Collections and customization",
-      "translated": 14848,
-      "total": 14848
-    },
-    {
-      "expansion": null,
-      "content": "Floating names",
-      "translated": 110396,
-      "total": 110396
-    },
-    {
-      "expansion": null,
       "content": "Chat and system messages",
       "translated": 13057,
       "total": 13057
     },
     {
       "expansion": null,
+      "content": "Quests",
+      "translated": 34938,
+      "total": 34938
+    },
+    {
+      "expansion": null,
       "content": "Dialogue and world lore",
       "translated": 43194,
       "total": 43194
+    },
+    {
+      "expansion": null,
+      "content": "Duties and field operations",
+      "translated": 23095,
+      "total": 23095
     },
     {
       "expansion": null,
@@ -122,8 +116,14 @@
     },
     {
       "expansion": null,
+      "content": "Character",
+      "translated": 59704,
+      "total": 59704
+    },
+    {
+      "expansion": null,
       "content": "Internal UI catalogs",
-      "translated": 2270,
+      "translated": 2286,
       "total": 2313
     }
   ],
@@ -53731,13 +53731,13 @@
   ],
   "internalUi": {
     "total": 2313,
-    "translated": 2270,
-    "pending": 43,
+    "translated": 2286,
+    "pending": 27,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
     "chars": 55131,
-    "percent": 98.1
+    "percent": 98.8
   },
   "futureLocalization": [
     {
