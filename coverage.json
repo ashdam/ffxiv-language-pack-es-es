@@ -1,9 +1,9 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 866784,
-  "total": 866811,
+  "translated": 866771,
+  "total": 866771,
   "percent": 100,
-  "chars": 63117864,
+  "chars": 63116792,
   "unresolved": 5785,
   "groups": [
     {
@@ -57,8 +57,8 @@
     {
       "expansion": null,
       "content": "Quests",
-      "translated": 34938,
-      "total": 34938
+      "translated": 34926,
+      "total": 34926
     },
     {
       "expansion": null,
@@ -69,8 +69,8 @@
     {
       "expansion": null,
       "content": "Duties and field operations",
-      "translated": 23095,
-      "total": 23095
+      "translated": 23094,
+      "total": 23094
     },
     {
       "expansion": null,
@@ -124,7 +124,7 @@
       "expansion": null,
       "content": "Internal UI catalogs",
       "translated": 2286,
-      "total": 2313
+      "total": 2286
     }
   ],
   "excludedFromLocalization": [
@@ -132,7 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 2276,
-      "total": 12706
+      "total": 12703
     },
     {
       "expansion": null,
@@ -150,13 +150,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 304343,
-        "translated": 304343,
+        "total": 304331,
+        "translated": 304331,
         "pending": 0,
         "stale": 0,
         "excluded": 135,
         "excludedTranslated": 27,
-        "chars": 36167719,
+        "chars": 36167191,
         "percent": 100
       },
       "children": [
@@ -23635,13 +23635,13 @@
             "cut_scene/"
           ],
           "counts": {
-            "total": 26215,
-            "translated": 26215,
+            "total": 26203,
+            "translated": 26203,
             "pending": 0,
             "stale": 0,
             "excluded": 25,
             "excludedTranslated": 7,
-            "chars": 2143696,
+            "chars": 2143168,
             "percent": 100
           },
           "children": [
@@ -23904,13 +23904,13 @@
               "value": "cut_scene/031/VoiceMan_03100",
               "sheets": [],
               "counts": {
-                "total": 203,
-                "translated": 203,
+                "total": 191,
+                "translated": 191,
                 "pending": 0,
                 "stale": 0,
                 "excluded": 0,
                 "excludedTranslated": 0,
-                "chars": 19849,
+                "chars": 19321,
                 "percent": 100
               },
               "children": []
@@ -29965,13 +29965,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 23095,
-        "translated": 23095,
+        "total": 23094,
+        "translated": 23094,
         "pending": 0,
         "stale": 0,
-        "excluded": 1246,
+        "excluded": 1244,
         "excludedTranslated": 1171,
-        "chars": 2429941,
+        "chars": 2429929,
         "percent": 100
       },
       "children": [
@@ -30744,13 +30744,13 @@
             "dpschallenge"
           ],
           "counts": {
-            "total": 9218,
-            "translated": 9218,
+            "total": 9217,
+            "translated": 9217,
             "pending": 0,
             "stale": 0,
-            "excluded": 958,
+            "excluded": 956,
             "excludedTranslated": 929,
-            "chars": 1488966,
+            "chars": 1488954,
             "percent": 100
           },
           "children": [
@@ -30891,7 +30891,7 @@
                 "translated": 4362,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 12,
+                "excluded": 10,
                 "excludedTranslated": 8,
                 "chars": 467363,
                 "percent": 100
@@ -30923,13 +30923,13 @@
               "value": "LeveClient",
               "sheets": [],
               "counts": {
-                "total": 282,
-                "translated": 282,
+                "total": 281,
+                "translated": 281,
                 "pending": 0,
                 "stale": 0,
                 "excluded": 0,
                 "excludedTranslated": 0,
-                "chars": 13240,
+                "chars": 13228,
                 "percent": 100
               },
               "children": []
@@ -31389,7 +31389,7 @@
         "translated": 67727,
         "pending": 0,
         "stale": 0,
-        "excluded": 1308,
+        "excluded": 1307,
         "excludedTranslated": 356,
         "chars": 5003372,
         "percent": 100
@@ -31851,7 +31851,7 @@
             "translated": 65794,
             "pending": 0,
             "stale": 0,
-            "excluded": 1241,
+            "excluded": 1240,
             "excludedTranslated": 334,
             "chars": 4912051,
             "percent": 100
@@ -51262,24 +51262,6 @@
               "children": []
             },
             {
-              "id": "interface/interface/sheet:story%2FStoryMain",
-              "name": "story/StoryMain",
-              "field": "sheet",
-              "value": "story/StoryMain",
-              "sheets": [],
-              "counts": {
-                "total": 0,
-                "translated": 0,
-                "pending": 0,
-                "stale": 0,
-                "excluded": 1,
-                "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
-              },
-              "children": []
-            },
-            {
               "id": "interface/interface/sheet:system%2FExitRange",
               "name": "system/ExitRange",
               "field": "sheet",
@@ -53730,14 +53712,14 @@
     }
   ],
   "internalUi": {
-    "total": 2313,
+    "total": 2286,
     "translated": 2286,
-    "pending": 27,
+    "pending": 0,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
-    "chars": 55131,
-    "percent": 98.8
+    "chars": 54599,
+    "percent": 100
   },
   "futureLocalization": [
     {
@@ -53753,14 +53735,6 @@
       "content": "Quest item descriptions",
       "total": 3530,
       "translated": 3530,
-      "pending": 0,
-      "pendingPercent": 0
-    },
-    {
-      "sheet": "Fate",
-      "content": "Fate",
-      "total": 4362,
-      "translated": 4362,
       "pending": 0,
       "pendingPercent": 0
     }
