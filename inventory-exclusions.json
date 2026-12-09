@@ -5,9 +5,7 @@
     "Matching hashes remove the row from this language pack's translation inventory.",
     "A changed source hash fails validation so the exclusion is reviewed. Translated rows are still served."
   ],
-
   "excludedSheets": [],
-
   "exclusion_groups": [
     {
       "why": "Keep other quest key item names in English. Spanish translates explicitly selected quest items.",
@@ -22,13 +20,6 @@
       "why": "Keep descriptions of unselected quest key items in English.",
       "rows": [
         { "gameKey": "EventItemHelp#2001512", "hash": "D225E71B5C23749F" }
-      ]
-    },
-    {
-      "why": "Unused beta labels explicitly marked as not needed.",
-      "rows": [
-        {"gameKey": "Fate#173.0", "hash": "93FE2F65496047A8"},
-        {"gameKey": "Fate#173.1", "hash": "92E4F81B354A5295"}
       ]
     }
   ]
