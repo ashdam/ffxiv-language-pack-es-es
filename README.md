@@ -14,7 +14,7 @@ Cómo colaborar con la traducción:
 **[eorzealocalized.com/localize/es-es.html](https://eorzealocalized.com/localize/es-es.html)**
 
 
-`glossary/expressions.json` contiene expresiones completas admitidas para la comprobación ortográfica.
+`gubal-validator/grammar-expressions.json` contiene expresiones completas admitidas para la comprobación ortográfica.
 Cada variante de género y número ocupa una entrada; sus palabras sueltas siguen comprobándose.
 Las locuciones importadas proceden de [Wikcionario, a través de Kaikki](https://kaikki.org/eswiktionary/),
 con atribución a sus colaboradores y licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
