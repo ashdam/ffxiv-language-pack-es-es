@@ -2,12 +2,13 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: ["corpus/**", "fonts/**", "layouts/**", "ui/**", "pack.json", "inventory-exclusions.json"]
   workflow_dispatch:
 permissions: {}
 jobs:
   release:
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/release.yml@1885e36fe207d6b1ddb97d775d6e3f5f328cde87
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/release.yml@7fcdb0b08fde2e860d0267b1c451d945a85a93a8
     permissions:
       contents: write
-    secrets: inherit
+    secrets:
+      LOCALIZATION_READER_PRIVATE_KEY: ${{ secrets.LOCALIZATION_READER_PRIVATE_KEY }}
+      LOCALIZATION_WRITER_PRIVATE_KEY: ${{ secrets.LOCALIZATION_WRITER_PRIVATE_KEY }}

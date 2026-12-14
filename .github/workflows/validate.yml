@@ -1,21 +1,23 @@
 name: Validate
 on:
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, edited]
   workflow_dispatch:
     inputs:
       rules:
-        description: "Comma-separated rules. Empty uses the CI rule list."
-        required: false
+        description: Additional rules for the selected branch, separated by commas. All required rules always run.
         type: string
-        default: ""
+        default: ''
 permissions: {}
 jobs:
-  validate:
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate.yml@1885e36fe207d6b1ddb97d775d6e3f5f328cde87
+  validate-pack:
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate-pack.yml@7fcdb0b08fde2e860d0267b1c451d945a85a93a8
     with:
       rules: ${{ inputs.rules || '' }}
     permissions:
       contents: read
       pull-requests: write
-    secrets: inherit
+      statuses: write
+    secrets:
+      LOCALIZATION_READER_PRIVATE_KEY: ${{ secrets.LOCALIZATION_READER_PRIVATE_KEY }}
