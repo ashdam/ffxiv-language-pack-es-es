@@ -6,9 +6,10 @@ on:
 permissions: {}
 jobs:
   release:
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/release.yml@dda1df90d94c5adb10a306c2157e300bbb421d62
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/release.yml@e8f08d3952cf8265ea448cc32b388324bd9cb47a
     permissions:
       contents: write
+      pull-requests: read
     secrets:
       LOCALIZATION_READER_PRIVATE_KEY: ${{ secrets.LOCALIZATION_READER_PRIVATE_KEY }}
       LOCALIZATION_WRITER_PRIVATE_KEY: ${{ secrets.LOCALIZATION_WRITER_PRIVATE_KEY }}
