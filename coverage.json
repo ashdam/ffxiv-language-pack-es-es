@@ -1,52 +1,16 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
   "translated": 866775,
-  "total": 866775,
+  "total": 866942,
   "percent": 100,
-  "chars": 63119680,
+  "chars": 63124121,
   "unresolved": 5785,
   "groups": [
-    {
-      "expansion": null,
-      "content": "Crafting and gathering",
-      "translated": 8560,
-      "total": 8560
-    },
     {
       "expansion": null,
       "content": "Interface menus",
       "translated": 67727,
       "total": 67727
-    },
-    {
-      "expansion": null,
-      "content": "Duties and field operations",
-      "translated": 23094,
-      "total": 23094
-    },
-    {
-      "expansion": null,
-      "content": "Other",
-      "translated": 17222,
-      "total": 17222
-    },
-    {
-      "expansion": null,
-      "content": "Quests",
-      "translated": 34926,
-      "total": 34926
-    },
-    {
-      "expansion": null,
-      "content": "Collections and customization",
-      "translated": 14848,
-      "total": 14848
-    },
-    {
-      "expansion": null,
-      "content": "Items",
-      "translated": 188773,
-      "total": 188773
     },
     {
       "expansion": null,
@@ -56,15 +20,27 @@
     },
     {
       "expansion": null,
-      "content": "Floating names",
-      "translated": 110396,
-      "total": 110396
+      "content": "Items",
+      "translated": 188773,
+      "total": 188773
     },
     {
       "expansion": null,
-      "content": "Chat and system messages",
-      "translated": 13061,
-      "total": 13061
+      "content": "Other",
+      "translated": 17222,
+      "total": 17222
+    },
+    {
+      "expansion": null,
+      "content": "Collections and customization",
+      "translated": 14848,
+      "total": 14848
+    },
+    {
+      "expansion": null,
+      "content": "Crafting and gathering",
+      "translated": 8560,
+      "total": 8560
     },
     {
       "expansion": null,
@@ -74,15 +50,39 @@
     },
     {
       "expansion": null,
-      "content": "Character",
-      "translated": 59704,
-      "total": 59704
+      "content": "Duties and field operations",
+      "translated": 23094,
+      "total": 23094
+    },
+    {
+      "expansion": null,
+      "content": "Floating names",
+      "translated": 110396,
+      "total": 110396
     },
     {
       "expansion": null,
       "content": "Place names",
       "translated": 10520,
       "total": 10520
+    },
+    {
+      "expansion": null,
+      "content": "Character",
+      "translated": 59704,
+      "total": 59704
+    },
+    {
+      "expansion": null,
+      "content": "Quests",
+      "translated": 34926,
+      "total": 34926
+    },
+    {
+      "expansion": null,
+      "content": "Chat and system messages",
+      "translated": 13061,
+      "total": 13061
     },
     {
       "expansion": "A Realm Reborn",
@@ -124,7 +124,7 @@
       "expansion": null,
       "content": "Internal UI catalogs",
       "translated": 2286,
-      "total": 2286
+      "total": 2453
     }
   ],
   "excludedFromLocalization": [
@@ -53712,14 +53712,14 @@
     }
   ],
   "internalUi": {
-    "total": 2286,
+    "total": 2453,
     "translated": 2286,
-    "pending": 0,
+    "pending": 167,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
-    "chars": 57487,
-    "percent": 100
+    "chars": 61928,
+    "percent": 93.2
   },
   "futureLocalization": [
     {
