@@ -47,7 +47,7 @@
     { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SOLKWYB_000_85", "hash": "2EFE6B7A9CCC3E9E", "target": "¡Prepara el hacha, <split(<string(gstr1)>, ,1)>! ¡Hay que ir para allá, ya!" },
     { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SIGHARD_000_40", "hash": "FEB5950B6023BB95", "target": "¡Ay, mierda y recontramierda! ¡Aléjate de mí, maldito bicharraco!" },
     { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SIGHARD_000_43", "hash": "FB7ED756F775B72C", "target": "¿Eh? ¡Oh! ¡Oh, gracias, <if(gnum4,señorita,señor)>!" },
-    { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SCENE00027_INSTANCE_BATTLE_YESNO_TITLE", "hash": "99C58864313A7D5D", "target": "El deber llama. ¿Deseas proceder con<br>«El hacha en la piedra»?" },
+    { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SCENE00027_INSTANCE_BATTLE_YESNO_TITLE", "hash": "99C58864313A7D5D", "target": "El deber llama. ¿Deseas proceder con<br>«<sheet(Quest,65849,0)>»?" },
     { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SCENE00027_INSTANCE_BATTLE_YESNO_YES", "hash": "1B319CCCF2033A4B", "target": "Sí" },
     { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SCENE00027_INSTANCE_BATTLE_YESNO_NO", "hash": "B52FDD9E1ED883CB", "target": "No" },
     { "gameKey": "quest/003/ClsExc050_00313#TEXT_CLSEXC050_00313_SIGHARD_000_90", "hash": "53A1779FE4B6480A", "target": "¡Gracias, <if(gnum4,señorita,señor)>! ¡Pensaba que no salía de esta!" },

@@ -6,7 +6,7 @@
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SEQ_01", "hash": "EB96B42A14365575", "target": "Xeerol Ja te ha pedido que prepares seis <sheet(Item,43898,2)> y se los entregues en Wachumeqimeqi.<br><br>※El valor de colección mínimo para esta entrega es de 260. Recibirás mejores recompensas por los objetos con un valor de 530 o más." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SEQ_02", "hash": "A6B567B7044F1B48", "target": "Entregas el zumo de higo chumbo a Xeerol Ja. Puedes seguir practicando tu oficio mientras esperas a la cata." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_TODO_00", "hash": "27E272CA0B1804EF", "target": "Preparar y entregar seis <sheet(Item,43898,2)> a Xeerol Ja" },
-    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_000", "hash": "D6D5691B87AD1360", "target": "Para emprender esta misión, primero debes completar la misión de la historia principal «El largo camino a Xak Tural»." },
+    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_000", "hash": "D6D5691B87AD1360", "target": "Para emprender esta misión, primero debes completar la misión de la historia principal «<sheet(Quest,70448,0)>»." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_HALNARUK_100_000", "hash": "DCA513BFF60D8CA6", "target": "Ffff... ¡Ffffkooo! ¡Xeerol Ja vuelve a sonreír! Será por la zumomezcla que le hicimos entre los dos, ¿verdad?" },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_XEEROLJA_000_010", "hash": "39BDD0039A72E73A", "target": "Justo a tiempo, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_XEEROLJA_000_011", "hash": "0703AD1DBFD1C71B", "target": "Ya sé qué zumo podríamos hacer para los Pelupelu. ¿Tienes un momento?" },
@@ -54,6 +54,6 @@
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_XEEROLJA_000_060", "hash": "6C0F64DCFA5A4957", "target": "¡Vamos a hacer una cata! ¡Qué ganas! Aunque tenemos mucho que preparar... Tú deja que me encargue de organizarla. En cuanto sepa algo más, te aviso." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_061", "hash": "9AD8CD5DC479F964", "target": "Xeerol Ja está entusiasmada con tu esfuerzo. ¡Ahora te considera <colortype(500)><edgecolortype(501)><if(gnum4,Proveedora,Proveedor)> de panaceas para Pelupelu<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_062", "hash": "18D684C8C9006B55", "target": "Podrás aceptar la siguiente misión de Xeerol Ja al alcanzar el nivel 100 en alquimia o cocina." },
-    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_063", "hash": "E99845CBD135E1FD", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «El protector y el destructor»." }
+    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_063", "hash": "E99845CBD135E1FD", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «<sheet(Quest,70478,0)>»." }
   ]
 }

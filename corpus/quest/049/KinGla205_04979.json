@@ -18,7 +18,7 @@
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_TODO_04", "hash": "EA1FCFF38C4F9A8B", "target": "Hablar con Pameka" },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_TODO_05", "hash": "A2562AF2E45E6AD2", "target": "<if([lnum1<lnum2],Sintetizar un <ennoun(Item,3,43909,1,1)> <sheet(Addon,9,0)>,Entregar el <ennoun(Item,3,43909,1,1)> <sheet(Addon,9,0)> a Pameka)>" },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_TODO_06", "hash": "57885F9D6E8AF56D", "target": "Hablar con Pameka" },
-    { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_000", "hash": "B82CF7284FF6279D", "target": "Para poder emprender esta misión, primero debes completar la misión principal «La promesa de paz»." },
+    { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_000", "hash": "B82CF7284FF6279D", "target": "Para poder emprender esta misión, primero debes completar la misión principal «<sheet(Quest,70432,0)>»." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_001", "hash": "C483CD5287A718F9", "target": "Después de escuchar a Zemoweni, no puedo dejar de preguntarme qué historias se habrán conservado en mi familia." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_002", "hash": "3EBDADDD33C96A68", "target": "Ya casi he terminado por hoy, así que cerraré la tienda e iré a hablar con mis padres. Quizá puedan orientarme, aunque luego tenga que buscar fuera de la ciudad." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_003", "hash": "7829FF0253943783", "target": "Si tengo que salir, me vendría bien que me acompañara. Es que apenas salgo de la ciudad..." },
@@ -120,7 +120,7 @@
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_100_701", "hash": "E50ADB897287605A", "target": "Al fin y al cabo, esto empezó por un encargo suyo. Espero que disfrute del libro." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_702", "hash": "7C1CB5B54702F13D", "target": "Y a usted, <split(<string(gstr1)>, ,1)>, no sé cómo agradecérselo. Me acompañó al Eco de Worlar y encima me ha regalado la que quizá sea su mejor cubierta hasta ahora." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_703", "hash": "3CE8C4A4CAFE16F4", "target": "En fin, tengo que volver al trabajo. Espero que le vaya muy bien con sus encargos hasta que volvamos a ver a Zemoweni." },
-    { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_704", "hash": "62D41E4530014104", "target": "Para poder completar la siguiente misión, primero debes completar la misión principal «Cada vez mayor, cada vez más brillante»." },
+    { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_704", "hash": "62D41E4530014104", "target": "Para poder completar la siguiente misión, primero debes completar la misión principal «<sheet(Quest,70447,0)>»." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_705", "hash": "A6824349ECFCDFC9", "target": "La próxima misión estará disponible con Pameka al alcanzar el nivel 98 como carpintero, curtidor o tejedor." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_710", "hash": "BE648B19E90B564C", "target": "Los objetos de calidad normal fabricados durante esta misión no tienen ninguna utilidad y no pueden venderse. Se recomienda descartarlos." }
   ]

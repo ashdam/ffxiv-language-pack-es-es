@@ -18,7 +18,7 @@
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TODO_04", "hash": "FC6EA7CD08A00FD8", "target": "Hablar con T'laqa Tia" },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TODO_05", "hash": "B52D52D2808ABE68", "target": "<if([lnum1<lnum2],Pescar un <sheet(Item,35849,0)> en el Ksiroda,Entregar el <sheet(Item,35849,0)> a T'laqa Tia)>" },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TODO_06", "hash": "ABD1A087D199F348", "target": "Hablar con T'laqa Tia en el Aula de los Investigadores" },
-    { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_001", "hash": "28ECDE95E852D1C7", "target": "Para avanzar en esta misión, primero debes completar la misión de la historia principal «En el fin del mundo»." },
+    { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_001", "hash": "28ECDE95E852D1C7", "target": "Para avanzar en esta misión, primero debes completar la misión de la historia principal «<sheet(Quest,69954,0)>»." },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TLAQATIA_000_010", "hash": "1CA4237234B42ED6", "target": "Con todo lo que me has ayudado, estoy cada vez más cerca de demostrar mi hipótesis. Otros espigadores también me están trayendo muestras de aguas más tranquilas." },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TLAQATIA_100_010", "hash": "29A0569EA2868E65", "target": "Pero me vendrían bien datos de lugares aún más lejanos. Y ahí es donde entras tú..." },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_AUBRACIE_000_011", "hash": "700BB55178779650", "target": "¡Profesor!" },
@@ -122,6 +122,6 @@
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TLAQATIA_100_117", "hash": "93B4CB896792712E", "target": "¡Ay, qué poca fe tienes! Aquí tenemos a la persona indicada. ¿Verdad, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_NELE_000_119", "hash": "B636965A01442508", "target": "¡Ja, ja, ja! Así se habla, T'laqa. Un buen investigador se plantea todas las opciones, incluso las que parecen imposibles. Sigue dándole vueltas y seguro que pronto encuentras una respuesta." },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_120", "hash": "47BECDD4C006DF08", "target": "Podrás aceptar la siguiente misión de T'laqa Tia al alcanzar el nivel 88 en pesca." },
-    { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_121", "hash": "F45E1E281212159E", "target": "Para aceptar la siguiente misión, primero debes completar la misión de la historia principal «Debes vivir, morir y saber»." }
+    { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_121", "hash": "F45E1E281212159E", "target": "Para aceptar la siguiente misión, primero debes completar la misión de la historia principal «<sheet(Quest,69974,0)>»." }
   ]
 }

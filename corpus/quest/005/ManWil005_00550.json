@@ -62,7 +62,7 @@
     { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_PAPASHAN_031", "hash": "BF19BEDB61F5A5F8", "target": "Conque ha conocido a Thancred. Es un erudito que se dedica a investigar las anomalías del éter. Se escucha con demasiado gusto, diría yo, pero es inofensivo." },
     { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_PAPASHAN_032", "hash": "E738D4DAE91383E3", "target": "Justo nos hacen falta <if(gnum4,aventureras,aventureros)> como usted, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_PAPASHAN_033", "hash": "0918DFC682649E35", "target": "Le ruego que ayude a la gente de Thanalan como nos ha ayudado hoy a nosotros." },
-    { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_TITLE", "hash": "819F1C89672A9EC2", "target": "¿Quieres iniciar el combate de la misión<br>«Bajo el Árbol del Sultán»?" },
+    { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_TITLE", "hash": "819F1C89672A9EC2", "target": "¿Quieres iniciar el combate de la misión<br>«<sheet(Quest,66086,0)>»?" },
     { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_YES", "hash": "82A941B241413048", "target": "Sí" },
     { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_NO", "hash": "C230FF0C0F9F1EB4", "target": "No" },
     { "gameKey": "quest/005/ManWil005_00550#TEXT_MANWIL005_00550_QIB_TODO001", "hash": "AAA92BBAD019911B", "target": "¡Derrota a los <sheet(BNpcName,945,2)>!" },
