@@ -12,7 +12,7 @@
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_TODO_01", "hash": "FD87CC88EB46BA19", "target": "Buscar a Donuhanu cerca del Cenote de Corteza Amarga" },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_TODO_02", "hash": "D46A36264EC81FE4", "target": "<if([lnum1<lnum2],Pescar un <ennoun(Item,3,43915,1,1)> cerca del Cenote de Corteza Amarga,Entregar el <ennoun(Item,3,43915,1,1)> a Donuhanu)>" },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_TODO_03", "hash": "E0495DC8B3EA14FC", "target": "Hablar con Donuhanu en Tuliyollal" },
-    { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_000", "hash": "0199A4B06470A2FF", "target": "Para emprender esta misión, primero debes completar la misión de la historia principal «Prueba de la hermandad»." },
+    { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_000", "hash": "0199A4B06470A2FF", "target": "Para emprender esta misión, primero debes completar la misión de la historia principal «<sheet(Quest,70444,0)>»." },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_PASHENINE_000_005", "hash": "0F633724C05C98D6", "target": "El <sheet(Item,43905,0)> que pescó era tan delicioso como poderoso. Dudo que me vuelva a entrar hambre en un buen rato..." },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_DONUHANU_000_009", "hash": "78D8DD8AC34E2D63", "target": "Ya ha llegado el momento, ¿eh? ¿Te ponen nervioso las pruebas?" },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_PASHENINE_000_010", "hash": "C7DDF825150A2FBC", "target": "Me da un poco de miedo poner a prueba mi magia en combate... Pero es lo que tengo que hacer para que los Whalaqee me reconozcan como uno de los suyos." },
@@ -76,6 +76,6 @@
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_PASHENINE_000_114", "hash": "5290B7F7A62BC824", "target": "Gracias. ¡No le decepcionaré!" },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_DONUHANU_000_115", "hash": "7D33B5ACF6DB8CC9", "target": "Cuando Pashenine esté a punto de volver, te aviso. Gracias, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_120", "hash": "F9E9DD6A845C004A", "target": "Podrás aceptar la siguiente misión de Donuhanu al alcanzar el nivel 98 en pesca." },
-    { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_121", "hash": "65674758A72FA285", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «El largo camino a Xak Tural»." }
+    { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_121", "hash": "65674758A72FA285", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «<sheet(Quest,70448,0)>»." }
   ]
 }

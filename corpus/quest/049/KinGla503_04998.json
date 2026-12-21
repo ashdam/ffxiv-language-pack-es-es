@@ -37,6 +37,6 @@
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_052", "hash": "749BD9246C9AFB67", "target": "No perdamos la práctica, ¿eh, <if(gnum4,muchacha,muchacho)>? ¡A saber qué nos va a pedir Pashenine la próxima vez!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_053", "hash": "EBCCDC7A1E54D735", "target": "Donuhanu está encantado con tus esfuerzos. ¡Ahora te considera <colortype(500)><edgecolortype(501)>Buscapeces a prueba de golpes<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_060", "hash": "9B6DEB0AD0DBC1D7", "target": "Podrás aceptar la siguiente misión de Donuhanu al alcanzar el nivel 95 en pesca." },
-    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_061", "hash": "877C12DC0EEDF78E", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «La Ruina del Cielo»." }
+    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_061", "hash": "877C12DC0EEDF78E", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «<sheet(Quest,70430,0)>»." }
   ]
 }

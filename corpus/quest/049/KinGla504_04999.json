@@ -8,7 +8,7 @@
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_TODO_00", "hash": "E661F8AF5286BF10", "target": "Pescar seis <sheet(Item,43905,2)> en el lago Karvarhur el Primero y entregárselos a Donuhanu" },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_PASHENINE_000_015", "hash": "A7A75D788CB99C97", "target": "¡<if(gnum4,Bienvenida,Bienvenido)> a Delicias Marinas de Donu...! ¡Ah, <split(<string(gstr1)>, ,1)>! Me alegro de verle." },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_PASHENINE_000_016", "hash": "3069E22A56FE2133", "target": "De vez en cuando echo una mano en la tienda. Es lo menos que puedo hacer para agradecerles todo lo que han hecho por mí, usted y Donuhanu." },
-    { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_SYSTEM_000_017", "hash": "F7212A8F7B15C24B", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «La Ruina del Cielo»." },
+    { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_SYSTEM_000_017", "hash": "F7212A8F7B15C24B", "target": "Para emprender la misión siguiente, primero debes completar la misión de la historia principal «<sheet(Quest,70430,0)>»." },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_DONUHANU_000_000", "hash": "3224A5FA7CC58CF1", "target": "¡<split(<string(gstr1)>, ,1)>! ¡Tengo buenas noticias!" },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_DONUHANU_000_001", "hash": "92A7FD559EE930A5", "target": "¿Te acuerdas de la clienta que se llevó el <sheet(Item,43904,0)>? ¡Va diciéndole a todo el mundo lo rico que está! La tienda tampoco está a rebosar, pero ¡anda que no se nota la diferencia!" },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_PASHENINE_000_002", "hash": "AAE2BCC16BCEBF5E", "target": "Me alegro de que mis recetas hayan servido de algo." },
@@ -39,6 +39,6 @@
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_PASHENINE_000_048", "hash": "0E04E1AD995538AA", "target": "Cuando termine... ¡creo que ya podré afrontar el rito!" },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_SYSTEM_000_050", "hash": "FBAAD569EC878A90", "target": "Donuhanu está rebosante de alegría con tus esfuerzos. ¡Ahora te considera <colortype(500)><edgecolortype(501)>Buscapeces sin miedo<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_SYSTEM_000_051", "hash": "54FC00F9DF996ECD", "target": "Ya está disponible la siguiente misión de Delicias Marinas de Donuhanu." },
-    { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_SYSTEM_000_060", "hash": "D8FA62BC01D84D65", "target": "Para emprender esta misión, primero debes completar la misión de la historia principal «Prueba de la hermandad»." }
+    { "gameKey": "quest/049/KinGla504_04999#TEXT_KINGLA504_04999_SYSTEM_000_060", "hash": "D8FA62BC01D84D65", "target": "Para emprender esta misión, primero debes completar la misión de la historia principal «<sheet(Quest,70444,0)>»." }
   ]
 }
